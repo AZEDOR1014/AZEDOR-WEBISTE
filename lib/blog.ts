@@ -15,6 +15,8 @@ export type BlogPost = {
   dateLabel: string;
   readTime: string;
   tag: string;
+  category: string;
+  niche: string;
   summary: string;
   answer: string;
   ctaPrimary: { label: string; href: string };
@@ -33,6 +35,8 @@ export const BLOG_POSTS: BlogPost[] = [
     dateLabel: "November 27, 2026",
     readTime: "6 min read",
     tag: "HVAC",
+    category: "Missed Calls",
+    niche: "HVAC",
     summary: "HVAC businesses answer only a small share of inbound calls — and every unanswered call is a homeowner who may call the next company. Here is what the published numbers say, and how to work out your own cost.",
     answer: "Missed calls cost HVAC companies booked jobs. Invoca's July 2026 home-services benchmarks found a person answered 34% of all inbound HVAC calls — counting every call, including misdials and quick hang-ups — against 52% across home services. Every call you miss is a homeowner who may call the next company on Google — and that job is gone before you even knew about it.",
     ctaPrimary: { label: "Get Your Free Audit", href: "/free-audit" },
@@ -103,6 +107,8 @@ BLOG_POSTS.push(
     dateLabel: "November 27, 2026",
     readTime: "6 min read",
     tag: "HVAC",
+    category: "AI Agents",
+    niche: "HVAC",
     summary: "Your techs are on a job. The phone rings. An AI receptionist answers in your business name, takes the details, and books the visit — so the call becomes a job, not a missed call.",
     answer: "An AI receptionist for HVAC is a Calling AI Agent that is built to answer your business phone in your business name, around the clock. It takes the caller's details, asks what they need, checks if it is urgent, and books the appointment — while your techs are out on a job and nobody is near the phone.",
     ctaPrimary: { label: "See the Calling AI Agent", href: "/solutions/calling-ai-agent" },
@@ -172,6 +178,8 @@ BLOG_POSTS.push(
     dateLabel: "November 27, 2026",
     readTime: "6 min read",
     tag: "Salon",
+    category: "Follow-up & CRM",
+    niche: "Salon",
     summary: "Most salon clients do not leave because they are unhappy. They leave because nobody followed up. A reminder, a rebook prompt, and a message to quiet clients bring them back.",
     answer: "Salons lose clients in the gap between visits. A client leaves happy, nobody reminds her to rebook, nobody follows up when she misses an appointment, and months pass. A simple follow-up system — a reminder, a rebook prompt at the right time, a no-show message, and a note to quiet clients — brings those clients back.",
     ctaPrimary: { label: "See CRM & Sales Automation", href: "/solutions/crm-sales-automation" },
@@ -241,6 +249,8 @@ BLOG_POSTS.push(
     dateLabel: "November 27, 2026",
     readTime: "6 min read",
     tag: "CRM",
+    category: "Follow-up & CRM",
+    niche: "All Service Businesses",
     summary: "Most leads do not say no. They just go quiet — because nobody replied fast, and nobody followed up. A CRM follow-up system fixes that, one lead at a time.",
     answer: "CRM follow-up turns more leads into booked jobs by giving every lead one record, one fast first reply, and a simple follow-up sequence that keeps going until the lead books or says no. Most leads go cold because nobody follows up — not because they chose a competitor on purpose.",
     ctaPrimary: { label: "See CRM & Sales Automation", href: "/solutions/crm-sales-automation" },
@@ -305,6 +315,8 @@ BLOG_POSTS.push(
     dateLabel: "November 27, 2026",
     readTime: "6 min read",
     tag: "HVAC",
+    category: "Reviews & Google",
+    niche: "HVAC",
     summary: "Your customers are happy after the job — but they never leave a review, because nobody asked. A simple ask at the right moment, with a direct link, turns happy customers into Google reviews.",
     answer: "To get more Google reviews for your HVAC business, ask every customer right after the job is done, when they are happiest. Send them a direct review link by text, so leaving a review takes one tap. Then reply to every review. Ask every customer, not only the happy ones — Google does not allow asking only happy customers.",
     ctaPrimary: { label: "See Reputation Management", href: "/solutions/reputation-management" },
@@ -379,6 +391,8 @@ BLOG_POSTS.push(
     dateLabel: "November 28, 2026",
     readTime: "6 min read",
     tag: "CRM",
+    category: "Booking & No-Shows",
+    niche: "All Service Businesses",
     summary: "An empty slot cannot be sold again. Most no-shows happen because the customer forgot — and a short reminder sequence fixes most of them. Here is the system that works for HVAC, salons, and spas.",
     answer: "To reduce no-shows for your service business, confirm every booking right away, send two or three text reminders before the visit, and make it easy to confirm, reschedule, or cancel with one tap. A systematic review of 29 studies found reminders cut missed appointments by about a third on average (Hasvold & Wootton, 2011) — and most no-shows happen because the customer forgot, not because they chose someone else.",
     ctaPrimary: { label: "Get Your Free Audit", href: "/free-audit" },
@@ -463,6 +477,8 @@ BLOG_POSTS.push(
     dateLabel: "November 29, 2026",
     readTime: "6 min read",
     tag: "HVAC",
+    category: "Missed Calls",
+    niche: "HVAC",
     summary: "A homeowner with a broken AC calls three companies at once. The one that replies first usually gets the job. Here is what the research says about speed to lead — and how to reply in minutes without hiring.",
     answer: "Speed to lead is how fast your HVAC business replies to an enquiry. In a Harvard Business Review study, firms that tried to contact a lead within an hour were nearly seven times as likely to qualify it as firms that waited an hour longer. The fix is a system that replies in minutes, while techs are on a job.",
     ctaPrimary: { label: "Get Your Free Audit", href: "/free-audit" },
@@ -535,6 +551,8 @@ BLOG_POSTS.push(
     dateLabel: "November 30, 2026",
     readTime: "6 min read",
     tag: "HVAC",
+    category: "Follow-up & CRM",
+    niche: "HVAC",
     summary: "You sent the estimate, the homeowner said they would think about it, and then nothing. That silence is not a no — it is a follow-up problem. Here is how HVAC estimate follow-up turns unsold quotes into booked jobs.",
     answer: "HVAC estimate follow-up is calls, texts, and emails sent after an unsold quote, until the homeowner says yes or no. Research cited by Built on Tenth finds that more than 80% of sales need five or more follow-up attempts, while most service businesses make fewer than two — so most unsold estimates go cold from silence, not from price.",
     ctaPrimary: { label: "Get Your Free Audit", href: "/free-audit" },
@@ -609,6 +627,8 @@ BLOG_POSTS.push(
     dateLabel: "December 1, 2026",
     readTime: "6 min read",
     tag: "HVAC",
+    category: "Follow-up & CRM",
+    niche: "HVAC",
     summary: "Your past customers are the cheapest revenue you will ever get — and most HVAC shops let that list go quiet. Here is how to win back lost customers with a short, honest sequence that brings them back.",
     answer: "A win-back campaign for HVAC is a short sequence of texts and emails sent to past customers who have gone quiet, to bring them back for a tune-up, repair, or replacement. SmartAC's 2026 benchmark puts winning a new HVAC customer at $296 to $350, while a referral from a past customer costs under $50.",
     ctaPrimary: { label: "Get Your Free Audit", href: "/free-audit" },
@@ -676,6 +696,8 @@ BLOG_POSTS.push(
     dateLabel: "December 2, 2026",
     readTime: "6 min read",
     tag: "HVAC",
+    category: "Lead Generation",
+    niche: "HVAC",
     summary: "Your ads and Google listing bring in leads — then the leads sit in an inbox while your team is on a job. Here is the four-step system that captures, qualifies, routes, and follows up every lead, automatically.",
     answer: "To automate lead generation for your HVAC company, build a system with four steps: capture every lead in a CRM, qualify it with a few questions, route it to your team, and follow up until the lead books or says no. It works day and night, so leads never sit in an inbox while your team is on a job.",
     ctaPrimary: { label: "Get Your Free Audit", href: "/free-audit" },
@@ -758,6 +780,8 @@ BLOG_POSTS.push(
     dateLabel: "December 3, 2026",
     readTime: "6 min read",
     tag: "Salon",
+    category: "Lead Generation",
+    niche: "Salon",
     summary: "Your chairs are not empty because clients do not want you. They are empty because booking is hard to find, slow to finish, or nobody asked for the next visit. Here is the simple plan that fixes it.",
     answer: "To get more salon bookings, make booking easy to find and fast to finish, answer booking questions within minutes, and ask every client to rebook before she leaves. Most lost bookings are not lost to a better salon — they are lost to a booking page that is hard to find, a slow reply, or no rebook ask.",
     ctaPrimary: { label: "Get Your Free Audit", href: "/free-audit" },
@@ -832,6 +856,8 @@ BLOG_POSTS.push(
     dateLabel: "December 4, 2026",
     readTime: "6 min read",
     tag: "HVAC",
+    category: "Reviews & Google",
+    niche: "HVAC",
     summary: "Your Google Business Profile is free — and for most HVAC companies, it is where the next job starts. Here is how to set it up right, keep it active, and make sure every call it brings gets answered.",
     answer: "A Google Business Profile for HVAC works when it is complete, correct, and active. Claim it, pick HVAC Contractor as your category, list every service and city you cover, add real photos, and ask every customer for a review. Then answer every call it brings — a missed call from your listing goes to the next company on the list.",
     ctaPrimary: { label: "Get Your Free Audit", href: "/free-audit" },
@@ -908,3 +934,18 @@ BLOG_POSTS.push(
     ],
   },
 );
+
+export const BLOG_CATEGORIES: string[] = [
+  "AI Agents",
+  "Missed Calls",
+  "Follow-up & CRM",
+  "Reviews & Google",
+  "Booking & No-Shows",
+  "Lead Generation",
+];
+
+export const BLOG_NICHES: string[] = [
+  "HVAC",
+  "Salon",
+  "All Service Businesses",
+];
