@@ -40,7 +40,7 @@ export default function DashboardPanel() {
   }, []);
   return (
     <div className="rounded-card border border-lineDark bg-deep p-5 shadow-2xl">
-      <div className="flex h-8 items-center justify-between border-b border-lineDark pb-4">
+      <div className="flex flex-col items-start gap-2 border-b border-lineDark pb-4 sm:h-8 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
         <p className="font-bold text-white">AZEDOR Growth System</p>
         <span className="flex items-center gap-1.5 rounded-full bg-lime px-3 py-1 text-xs font-bold text-ink">
           <motion.span className="h-2 w-2 rounded-full bg-ink" animate={{ opacity: [1, 0.2, 1] }} transition={{ duration: 1.4, repeat: Infinity }} />
@@ -50,7 +50,7 @@ export default function DashboardPanel() {
       {/* Calling AI Agent chat — all 4 messages always shown, fixed height. Only the
           newest message is highlighted (opacity / colour), nothing is
           added, removed or resized, so the card height never changes. */}
-      <div className="mt-4 h-[248px] overflow-hidden rounded-xl border border-lineDark bg-ink/60 p-3" aria-label="Example Calling AI Agent chat — interactive demonstration">
+      <div className="mt-4 h-[280px] overflow-hidden rounded-xl border border-lineDark bg-ink/60 p-3 sm:h-[248px]" aria-label="Example Calling AI Agent chat — interactive demonstration">
         <div className="flex h-full flex-col justify-between gap-2">
           {CHAT.map((m, i) => (
             <p

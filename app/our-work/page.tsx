@@ -49,7 +49,7 @@ export default function OurWork() {
           <p className="mt-4 max-w-2xl text-lg text-mutedDark">These are illustrative examples of the systems AZEDOR builds — not named clients, and not measured results. Each one shows a challenge, the system built for it, and what that system is for.</p>
         </div>
       </section>
-      <section className="py-20">
+      <section className="py-14 sm:py-16 lg:py-20">
         <div className="mx-auto grid max-w-shell gap-5 px-4 sm:px-6 md:grid-cols-2">
           {PROJECTS.map((p) => (
             <article key={p.title} className="overflow-hidden rounded-card border border-line bg-white">
@@ -66,7 +66,7 @@ export default function OurWork() {
           ))}
         </div>
       </section>
-      <section className="bg-paper py-20"><div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
+      <section className="bg-paper py-14 sm:py-16 lg:py-20"><div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
         <div><SectionHead label="Your business next" title="Want a System Like One of These?" sub="Start with a free audit. We check your ads, reply speed, booking and follow-up — and show you, in writing, which system fits your business and what it would take to build." /></div>
         <AuditForm compact />
       </div></section>

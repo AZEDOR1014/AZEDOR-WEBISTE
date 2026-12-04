@@ -39,7 +39,7 @@ export default function FreeAudit() {
           <p className="mt-4 max-w-2xl text-lg text-mutedDark">No booking calendar. Submit your details and AZEDOR will contact you afterward through its sales follow-up process. Free, with no obligation.</p>
         </div>
       </section>
-      <section className="py-20">
+      <section className="py-14 sm:py-16 lg:py-20">
         <div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
           <div>
             <h2 className="text-2xl font-bold">What you receive</h2>

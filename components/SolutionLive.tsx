@@ -12,10 +12,10 @@ import { Megaphone, Globe, PhoneCall, KanbanSquare, Workflow, Star, Check, Send,
  * page jumps up or down (same stability rule as the hero fix).
  */
 
-function LiveShell({ title, children, height = "h-[360px]" }: { title: string; children: ReactNode; height?: string }) {
+function LiveShell({ title, children, height = "h-auto sm:h-[360px]" }: { title: string; children: ReactNode; height?: string }) {
   return (
     <div className={`overflow-hidden rounded-card border border-lineDark bg-deep p-5 text-white shadow-xl ${height}`}>
-      <div className="flex h-8 items-center justify-between border-b border-lineDark pb-3">
+      <div className="flex flex-col items-start gap-2 border-b border-lineDark pb-3 sm:h-8 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
         <p className="font-bold">{title}</p>
         <span className="flex items-center gap-1.5 rounded-full bg-lime px-3 py-1 text-xs font-bold text-ink">
           <span className="h-2 w-2 animate-pulse rounded-full bg-ink" /> Live — interactive demonstration
@@ -45,8 +45,8 @@ function AdsLive() {
     <LiveShell title="Paid Advertising — interactive ads demonstration">
       <div className="grid grid-cols-3 gap-3">
         {[["Ad spend today", `$${spend.toFixed(1)}`], ["Leads today", `${leads}`], ["Cost per lead", `$${cpl}`]].map(([l, v]) => (
-          <div key={l} className="h-[64px] rounded-xl border border-lineDark bg-ink/60 px-3 py-2">
-            <p className="text-[11px] text-mutedDark">{l}</p>
+          <div key={l} className="min-h-[64px] rounded-xl border border-lineDark bg-ink/60 px-3 py-2">
+            <p className="text-[11px] leading-tight text-mutedDark">{l}</p>
             <p className="text-xl font-extrabold text-lime">{v}</p>
           </div>
         ))}
@@ -68,7 +68,7 @@ function FunnelLive() {
   useTicker(3000, () => setCounts(([a, b, c]) => [a + 3, b + 1, c + (Math.random() > 0.6 ? 1 : 0)]));
   const stages = [["Attract — ad clicks", counts[0], "#F59E0B"], ["Capture — form visits", counts[1], "#0EA5E9"], ["Convert — bookings", counts[2], "#C3F75D"]] as const;
   return (
-    <LiveShell title="Websites & Funnels — first three stages in detail" height="h-[430px]">
+    <LiveShell title="Websites & Funnels — first three stages in detail" height="h-auto sm:h-[430px]">
       <p className="mb-3 text-xs leading-relaxed text-mutedDark">A closer look at three stages of the six-stage Growth System — Attract → Capture → Convert (booking). The full system then adds Engage (fast answering), Deliver and Retain. Figures are illustrative.</p>
       <div className="space-y-2">
         {stages.map(([label, n, color], i) => (
@@ -148,11 +148,11 @@ function ConversationLive() {
   const ChannelIcon = chat.icon;
   return (
     <LiveShell title="Conversation AI Agent — interactive chat demonstration">
-      <p className="flex h-[24px] items-center gap-2 text-xs font-bold text-white">
-        <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-lime/15 text-lime"><ChannelIcon size={13} /></span>
-        Channel: {chat.channel} <span className="font-normal text-mutedDark">· the same Conversation AI Agent answers here too</span>
+      <p className="flex min-h-[24px] flex-wrap items-center gap-x-2 gap-y-1 text-xs font-bold text-white">
+        <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-lime/15 text-lime"><ChannelIcon size={13} /></span>
+        <span>Channel: {chat.channel}</span> <span className="font-normal text-mutedDark">· the same Conversation AI Agent answers here too</span>
       </p>
-      <div className="mt-2 flex h-[200px] flex-col justify-between gap-2">
+      <div className="mt-2 flex h-[240px] flex-col justify-between gap-2 sm:h-[200px]">
         {chat.messages.map((m, i) => (
           <p
             key={m.text}
@@ -364,19 +364,19 @@ function CallingLive() {
   const mm = String(Math.floor(seconds / 60)).padStart(2, "0");
   const ss = String(seconds % 60).padStart(2, "0");
   return (
-    <LiveShell title="Calling AI Agent — interactive phone-call demonstration" height="h-[560px] sm:h-[540px]">
-      <div className="flex h-[56px] items-center justify-between gap-2">
+    <LiveShell title="Calling AI Agent — interactive phone-call demonstration" height="h-auto sm:h-[540px]">
+      <div className="flex min-h-[56px] flex-wrap items-center justify-between gap-x-2 gap-y-1">
         <div className="flex flex-1 items-center gap-2">
           <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10 text-white"><User size={18} /></span>
-          <span><span className="block text-sm font-bold">Caller</span><span className="block text-[11px] text-mutedDark">Customer, calling from home</span></span>
+          <span className="min-w-0"><span className="block text-sm font-bold">Caller</span><span className="block text-[11px] text-mutedDark">Customer, calling from home</span></span>
         </div>
-        <span className="flex items-center gap-1 text-xs font-bold text-lime"><PhoneIncoming size={14} /> {playing && !done ? "On the call" : done ? "Call ended" : paused ? "Call paused" : "Incoming call"}</span>
+        <span className="order-3 flex w-full items-center justify-center gap-1 text-xs font-bold text-lime sm:order-none sm:w-auto sm:justify-start"><PhoneIncoming size={14} /> {playing && !done ? "On the call" : done ? "Call ended" : paused ? "Call paused" : "Incoming call"}</span>
         <div className="flex flex-1 items-center justify-end gap-2">
-          <span className="text-right"><span className="block text-sm font-bold">Calling AI Agent</span><span className="block text-[11px] text-mutedDark">AI Receptionist</span></span>
+          <span className="min-w-0 text-right"><span className="block text-sm font-bold">Calling AI Agent</span><span className="block text-[11px] text-mutedDark">AI Receptionist</span></span>
           <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-lime/15 text-lime"><PhoneCall size={18} /></span>
         </div>
       </div>
-      <div ref={scrollRef} className="mt-2 flex h-[300px] flex-col justify-start gap-2 overflow-y-auto pr-1">
+      <div ref={scrollRef} className="mt-2 flex h-[260px] flex-col justify-start gap-2 overflow-y-auto pr-1 sm:h-[300px]">
         {CALL_LINES.filter((_, i) => i < shown).map((m) => (
           <p
             key={m.text}
@@ -388,9 +388,9 @@ function CallingLive() {
         {shown === 0 && <p className="py-2 text-center text-xs text-mutedDark">Press play to hear an example call — spoken aloud, line by line, with a typed transcript.</p>}
         {voiceError && <p className="py-2 text-center text-xs font-bold text-amber-400">{voiceError}</p>}
       </div>
-      <div className="mt-3 flex h-[40px] items-center justify-between gap-2">
-        <span className="rounded-full bg-white/10 px-3 py-1.5 text-xs font-bold">Status: <span className="text-lime">{status}</span></span>
-        <span className="flex items-center gap-1.5 text-sm font-bold tabular-nums"><Clock size={14} className="text-lime" /> {mm}:{ss}</span>
+      <div className="mt-3 flex min-h-[40px] flex-wrap items-center gap-2">
+        <span className="shrink-0 rounded-full bg-white/10 px-3 py-1.5 text-xs font-bold">Status: <span className="text-lime">{status}</span></span>
+        <span className="flex shrink-0 items-center gap-1.5 text-sm font-bold tabular-nums"><Clock size={14} className="text-lime" /> {mm}:{ss}</span>
         {done ? (
           <button onClick={start} className="flex h-10 shrink-0 items-center gap-1.5 rounded-lg bg-lime px-4 text-sm font-bold text-ink"><RotateCcw size={15} /> Replay the call</button>
         ) : playing ? (
@@ -428,11 +428,11 @@ function CrmLive() {
   }, []);
   return (
     <LiveShell title="CRM & Sales Automation — interactive pipeline demonstration">
-      <div className="grid h-[190px] grid-cols-5 gap-2">
+      <div className="grid gap-2 sm:h-[190px] sm:grid-cols-5">
         {STAGES.map((s, si) => (
-          <div key={s} className="rounded-xl border border-lineDark bg-ink/60 p-2">
-            <p className="h-5 text-center text-[11px] font-bold text-mutedDark">{s}</p>
-            <div className="mt-2 space-y-2">
+          <div key={s} className="rounded-xl border border-lineDark bg-ink/60 p-2 sm:block">
+            <p className="min-h-5 text-[11px] font-bold text-mutedDark sm:text-center">{s}</p>
+            <div className="mt-2 flex flex-wrap gap-2 sm:block sm:space-y-2">
               {LEADS.filter((_, li) => pos[li] === si).map((l) => (
                 <p key={l} className="rounded-lg bg-lime/15 px-2 py-1.5 text-[11px] font-semibold leading-tight text-lime">{l}</p>
               ))}
@@ -461,14 +461,14 @@ function WorkflowLive() {
   }, []);
   return (
     <LiveShell title="Business Process Automation — interactive workflow demonstration">
-      <div className="flex h-[232px] flex-col justify-between gap-2">
+      <div className="flex flex-col justify-between gap-2 sm:h-[232px]">
         {WF_STEPS.map((s, i) => (
-          <div key={s} className="flex h-[52px] items-center gap-3 rounded-xl border border-lineDark bg-ink/60 px-3">
+          <div key={s} className="flex min-h-[52px] items-center gap-3 rounded-xl border border-lineDark bg-ink/60 px-3 py-2">
             <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-extrabold ${i < step ? "bg-lime text-ink" : i === step ? "bg-white/20 text-white" : "bg-white/5 text-mutedDark"}`}>
               {i < step ? <Check size={14} /> : i + 1}
             </span>
-            <span className="flex-1 text-sm font-semibold">{s}</span>
-            <span className="flex items-center gap-1 text-[11px] text-mutedDark"><Clock size={12} /> {i < step ? time : "—"}</span>
+            <span className="min-w-0 flex-1 text-sm font-semibold leading-snug">{s}</span>
+            <span className="flex shrink-0 items-center gap-1 text-[11px] text-mutedDark"><Clock size={12} /> {i < step ? time : "—"}</span>
           </div>
         ))}
       </div>
@@ -499,12 +499,12 @@ function ReviewsLive() {
   const shown = [REVIEW_EVENTS[idx], REVIEW_EVENTS[(idx + 1) % REVIEW_EVENTS.length], REVIEW_EVENTS[(idx + 2) % REVIEW_EVENTS.length]];
   return (
     <LiveShell title="Reputation Management — interactive review demonstration">
-      <div className="flex h-[232px] flex-col justify-between gap-2">
+      <div className="flex flex-col justify-between gap-2 sm:h-[232px]">
         {shown.map((r, i) => (
-          <div key={`${r.label}-${i}`} className="flex h-[70px] items-center gap-3 rounded-xl border border-lineDark bg-ink/60 px-3">
+          <div key={`${r.label}-${i}`} className="flex min-h-[70px] items-center gap-3 rounded-xl border border-lineDark bg-ink/60 px-3 py-2">
             <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-lime/15 text-lime"><Star size={16} /></span>
             <div className="min-w-0">
-              <p className="text-sm font-semibold">{r.label}</p>
+              <p className="text-sm font-semibold leading-snug">{r.label}</p>
               <p className="truncate text-xs text-mutedDark">{r.detail}</p>
             </div>
           </div>

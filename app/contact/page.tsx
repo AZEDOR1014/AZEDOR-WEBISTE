@@ -39,7 +39,7 @@ export default function Contact() {
           <p className="mt-4 max-w-2xl text-lg text-mutedDark">A general question, pricing, or a partnership — send a message and we will reply. No booking calendar on this page.</p>
         </div>
       </section>
-      <section className="py-20">
+      <section className="py-14 sm:py-16 lg:py-20">
         <div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
           <div>
             <SectionHead label="Talk to AZEDOR" title="Send a Message" sub="Use this form for a general message. It is not the audit form — for a free review of where your business loses leads, use the Free Audit form instead." />

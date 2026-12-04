@@ -15,8 +15,8 @@ export default function Header() {
     <>
     <header className="sticky top-0 z-50 border-b border-lineDark bg-ink/95 text-white backdrop-blur">
       <div className="mx-auto flex h-16 max-w-shell items-center justify-between px-4 sm:px-6">
-        <Link href="/" aria-label="AZEDOR — home"><Image src="/images/logo-azedor-transparent.png" alt="AZEDOR" width={480} height={122} priority className="h-10 w-auto sm:h-12" /></Link>
-        <nav className="hidden items-center gap-6 text-sm font-semibold lg:flex" aria-label="Main">
+        <Link href="/" aria-label="AZEDOR — home"><Image src="/images/logo-azedor-transparent.png" alt="AZEDOR" width={480} height={122} priority className="h-10 w-auto xl:h-12" /></Link>
+        <nav className="hidden items-center gap-4 text-sm font-semibold lg:flex xl:gap-6" aria-label="Main">
           <div className="relative" onMouseEnter={() => setMenu("solutions")} onMouseLeave={() => setMenu(null)} onKeyDown={onMenuKeyDown}>
             <button className="flex min-h-[44px] items-center gap-1 py-2 hover:text-lime" aria-expanded={menu === "solutions"} aria-haspopup="true" aria-controls="menu-solutions" onClick={() => toggleMenu("solutions")}>Solutions <ChevronDown size={14} aria-hidden /></button>
             {menu === "solutions" && (
@@ -59,7 +59,7 @@ export default function Header() {
         </div>
       </div>
       {open && (
-        <div id="mobile-menu" className="border-t border-lineDark bg-ink px-4 pb-6 pt-2 lg:hidden">
+        <div id="mobile-menu" className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-lineDark bg-ink px-4 pb-6 pt-2 lg:hidden">
           <p className="py-2 text-xs font-bold uppercase tracking-wider text-lime">Solutions</p>
           {SOLUTIONS.map((s) => (<Link key={s.slug} href={`/solutions/${s.slug}`} onClick={() => setOpen(false)} className="flex min-h-[44px] items-center py-1 text-sm">{s.name}</Link>))}
           <p className="py-2 text-xs font-bold uppercase tracking-wider text-lime">Industries</p>

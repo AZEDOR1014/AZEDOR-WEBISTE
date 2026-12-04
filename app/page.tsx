@@ -88,7 +88,7 @@ export default function Home() {
       </section>
 
       {/* 2. Problems bento */}
-      <section className="bg-tintLime py-24">
+      <section className="bg-tintLime py-16 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-shell px-4 sm:px-6">
           <SectionHead label="The problem" title="Your Business Doesn't Need More Disconnected Tools." sub="Ads bring inquiries. Disconnected tools lose them." />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -107,7 +107,7 @@ export default function Home() {
       </section>
 
       {/* 3. Growth System */}
-      <section className="bg-ink py-24 text-white">
+      <section className="bg-ink py-16 sm:py-20 lg:py-24 text-white">
         <div className="mx-auto max-w-shell px-4 sm:px-6">
           <SectionHead dark label="The AZEDOR Growth System" title="One Connected System. Every Stage of Your Customer Journey." sub="Every stage connects to the next. We build the combination your business needs." />
           <FunnelDiagram steps={JOURNEY} />
@@ -115,7 +115,7 @@ export default function Home() {
       </section>
 
       {/* 4. Industries */}
-      <section className="bg-paper py-24">
+      <section className="bg-paper py-16 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-shell px-4 sm:px-6">
           <SectionHead label="Industries" title="Different Industries. Different Challenges. Customized Solutions." sub="One system, shaped to how your business actually works." />
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -145,7 +145,7 @@ export default function Home() {
       </section>
 
       {/* 5. Problem explorer */}
-      <section className="bg-paper py-24">
+      <section className="bg-paper py-16 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-shell px-4 sm:px-6">
           <SectionHead label="Interactive" title="What's Holding Your Business Back?" sub="Select a problem. See what usually causes it and what AZEDOR would build to fix it." />
           <ProblemExplorer />
@@ -153,7 +153,7 @@ export default function Home() {
       </section>
 
       {/* 6. Seven solutions */}
-      <section className="py-24">
+      <section className="py-16 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-shell px-4 sm:px-6">
           <SectionHead label="Solutions" title="Everything You Need to Connect Marketing, Sales and Operations." />
           <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -175,7 +175,7 @@ export default function Home() {
       </section>
 
       {/* 7. System in action */}
-      <section className="bg-deep py-24 text-white">
+      <section className="bg-deep py-16 sm:py-20 lg:py-24 text-white">
         <div className="mx-auto max-w-shell px-4 sm:px-6">
           <SectionHead dark label="See the system in action" title="Real Examples. Clearly Labelled." sub="Illustrative examples of how the system works — not real client results." />
           <SystemExamples />
@@ -183,7 +183,7 @@ export default function Home() {
       </section>
 
       {/* 8. Calculator */}
-      <section className="bg-tintTeal py-24">
+      <section className="bg-tintTeal py-16 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-shell px-4 sm:px-6">
           <SectionHead label="Calculator" title="How Much Are Lost Leads Costing You?" sub="Move the sliders. See an illustrative estimate of what missed follow-up could be worth — not a guaranteed result." />
           <LeadLossCalculator />
@@ -191,7 +191,7 @@ export default function Home() {
       </section>
 
       {/* 9. Why AZEDOR */}
-      <section className="bg-tintAmber py-24">
+      <section className="bg-tintAmber py-16 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-shell px-4 sm:px-6">
           <SectionHead label="Why AZEDOR?" title="AZEDOR vs. Conventional Agencies vs. Disconnected Tools" sub="The difference: AZEDOR connects everything into one system." />
           <div className="overflow-x-auto rounded-card border border-line bg-white">
@@ -213,7 +213,7 @@ export default function Home() {
       </section>
 
       {/* 10. How it works */}
-      <section className="bg-tintSky py-24">
+      <section className="bg-tintSky py-16 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-shell px-4 sm:px-6">
           <SectionHead label="How it works" title="From First Call to a System That Runs." />
           <ProcessSteps steps={[
@@ -226,7 +226,7 @@ export default function Home() {
       </section>
 
       {/* 11. Founder */}
-      <section className="bg-paper py-24">
+      <section className="bg-paper py-16 sm:py-20 lg:py-24">
         <div className="mx-auto grid max-w-shell items-center gap-10 px-4 sm:px-6 lg:grid-cols-2">
           <div>
             <SectionHead label="About AZEDOR" title="Business Problems First. Technology Second." sub="Remote agency. We start with how your business works — then build the system around it." />
@@ -244,7 +244,7 @@ export default function Home() {
       </section>
 
       {/* 12. FAQs */}
-      <section className="py-24">
+      <section className="py-16 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6">
           <SectionHead label="FAQs" title="Questions About Working With AZEDOR" />
           <Faq items={[
@@ -262,7 +262,7 @@ export default function Home() {
       </section>
 
       {/* 13. Final audit CTA */}
-      <section className="bg-ink py-20 text-white">
+      <section className="bg-ink py-14 sm:py-16 lg:py-20 text-white">
         <div className="mx-auto grid max-w-shell items-center gap-10 px-4 sm:px-6 lg:grid-cols-2">
           <div>
             <h2 className="text-3xl font-extrabold leading-snug sm:text-4xl">Find Out Where Your Business Is Losing Opportunities.</h2>

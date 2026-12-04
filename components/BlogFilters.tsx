@@ -111,7 +111,7 @@ export default function BlogFilters({ posts, categories, niches, guides }: Props
     }`;
 
   return (
-    <section className="py-20">
+    <section className="py-14 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-shell px-4 sm:px-6">
         <div className="mb-10 grid gap-4 sm:grid-cols-3">
           {[
@@ -173,7 +173,7 @@ export default function BlogFilters({ posts, categories, niches, guides }: Props
                   className={`card text-left ${active ? "ring-2 ring-ink" : ""}`}
                 >
                   <span className="flex items-center justify-between gap-2">
-                    <span className="text-lg font-bold">{g.niche}</span>
+                    <span className="min-w-0 text-lg font-bold">{g.niche}</span>
                     <span className="whitespace-nowrap text-sm font-bold text-muted">
                       {count === 0 ? "Coming soon" : count === 1 ? "1 guide" : `${count} guides`}
                     </span>

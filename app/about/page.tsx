@@ -32,12 +32,12 @@ export const metadata: Metadata = {
 export default function Page() {
   return (<>
     <section className="bg-ink bg-grid-dark py-16 text-white lg:py-20"><div className="mx-auto flex max-w-shell flex-wrap items-center gap-8 px-4 sm:px-6"><Image src="/images/logo-azedor-square-transparent.png" alt="AZEDOR logo" width={600} height={472} priority className="h-28 w-auto sm:h-36" /><div><p className="text-xs font-bold uppercase tracking-[0.2em] text-lime">About AZEDOR</p><h1 className="mt-4 max-w-3xl text-4xl font-extrabold leading-tight sm:text-5xl">AZEDOR Builds Systems, Not Just Ads.</h1></div></div></section>
-    <section className="py-20"><div className="mx-auto max-w-3xl px-4 sm:px-6 prose-p:text-muted prose-p:leading-relaxed">
+    <section className="py-14 sm:py-16 lg:py-20"><div className="mx-auto max-w-3xl px-4 sm:px-6 prose-p:text-muted prose-p:leading-relaxed">
       <p>AZEDOR is a remote digital marketing and automation agency for service-based businesses in the USA. We start with HVAC, salons and spas — and the same system works for every service business.</p>
       <p>We do not stop at leads. We follow the job from first enquiry to booking to review — Attract, Capture, Engage, Convert, Deliver, Retain — in one connected system, not a pile of disconnected tools.</p>
       <p>What we believe: slow follow-up loses the job. Fast, honest follow-up wins it.</p>
     </div></section>
-    <section className="bg-paper py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
+    <section className="bg-paper py-14 sm:py-16 lg:py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
       <SectionHead label="What we do" title="Business Problems First. Technology Second." sub="Four rules shape every system we build." />
       <div className="grid gap-4 sm:grid-cols-2">
         {[
@@ -50,7 +50,7 @@ export default function Page() {
         ))}
       </div>
     </div></section>
-    <section className="py-20"><div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
+    <section className="py-14 sm:py-16 lg:py-20"><div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
       <div>
         <SectionHead label="What we do not do" title="What You Will Not Find Here" />
         <ul className="space-y-3 text-muted">
@@ -73,7 +73,7 @@ export default function Page() {
         </div>
       </div>
     </div></section>
-    <section className="bg-paper py-20"><div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
+    <section className="bg-paper py-14 sm:py-16 lg:py-20"><div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
       <div><SectionHead label="Free audit" title="Find Out Where Your Business Is Losing Opportunities" sub="We review your website and funnel, lead handling, sales follow-up, CRM and automation — then give you customized recommendations in writing." /></div>
       <AuditForm compact />
     </div></section>

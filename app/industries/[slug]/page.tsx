@@ -43,14 +43,14 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
         <div className="relative h-72 overflow-hidden rounded-card sm:h-96"><Image src={ind.image} alt={`${ind.name} business`} fill sizes="(max-width: 1280px) 100vw, 1280px" className="object-cover" priority /></div>
       </div>
     </section>
-    <section className="py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
+    <section className="py-14 sm:py-16 lg:py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
       <SectionHead label={`Problems in ${ind.name}`} title="The Problems That Cost You Customers" />
       <div className="grid gap-4 md:grid-cols-3">{ind.problems.map((p) => (<article key={p.title} className="rounded-card border border-line bg-white p-6"><h3 className="text-xl font-bold">{p.title}</h3><p className="mt-2 text-muted">{p.example}</p><p className="mt-3 border-t border-line pt-3 text-sm font-semibold">{p.consequence}</p></article>))}</div>
     </div></section>
-    <section className="bg-paper py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
+    <section className="bg-paper py-14 sm:py-16 lg:py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
       <BeforeAfter before={ind.before} after={ind.after} />
     </div></section>
-    <section className="bg-ink py-20 text-white"><div className="mx-auto max-w-shell px-4 sm:px-6">
+    <section className="bg-ink py-14 sm:py-16 lg:py-20 text-white"><div className="mx-auto max-w-shell px-4 sm:px-6">
       <SectionHead dark label="Your customer journey" title={`The ${ind.name} Customer Journey`} />
       <FunnelDiagram steps={JOURNEY.map((j, i) => {
         const indWords = [
@@ -65,7 +65,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
       })} />
       <p className="mt-6 text-center text-sm text-mutedDark">The six-stage AZEDOR Growth System — Attract → Capture → Engage → Convert → Deliver → Retain — shaped for {ind.name}. <Link href="/how-it-works" className="font-bold text-lime underline">See how it works →</Link></p>
     </div></section>
-    <section style={{ backgroundColor: GROUP_ACCENT[ind.group].soft }} className="py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
+    <section style={{ backgroundColor: GROUP_ACCENT[ind.group].soft }} className="py-14 sm:py-16 lg:py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
       <SectionHead label="Solutions" title={`Solutions for ${ind.name}`} sub={`Every solution, shaped for how a ${ind.name.toLowerCase()} business actually works — from the first ad click to the review after the job.`} />
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {SOLUTIONS.map((s) => (
@@ -83,13 +83,13 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
         </Link>
       </div>
     </div></section>
-    <section className="py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
+    <section className="py-14 sm:py-16 lg:py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
       <SectionHead label="Customized solutions" title={`What AZEDOR Builds for ${ind.name}`} />
       <ul className="grid gap-3 sm:grid-cols-2">{ind.solutions.map((s) => (<li key={s} className="rounded-card border border-line bg-white px-5 py-4 font-semibold">✓ {s}</li>))}</ul>
       <h3 className="mt-12 text-2xl font-bold">Your CRM pipeline</h3>
       <ol className="mt-4 flex flex-wrap items-center gap-2">{ind.pipeline.map((s, i) => (<Reveal key={s} delay={i * 0.08} className="flex items-center gap-2"><li className="rounded-full border border-line bg-paper px-4 py-2 text-sm font-semibold">{i + 1}. {s}</li>{i < ind.pipeline.length - 1 && <span aria-hidden className="font-bold text-limeDeep">→</span>}</Reveal>))}</ol>
     </div></section>
-    <section className="py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
+    <section className="py-14 sm:py-16 lg:py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
       <SectionHead label="What happens next" title={`How a ${ind.name} Business Starts With AZEDOR`} sub="Three short steps. No obligation at any of them." />
       <ol className="grid gap-4 md:grid-cols-3">
         {[["1", "Free audit", "We check your ads, reply speed, booking and follow-up — and show you the leaks in writing."], ["2", "Written plan", "A system designed around your services, prices and booking flow, with scope and timeline."], ["3", "Build and test", "Built and tested with you before anything goes live."]].map(([n, t, d]) => (
@@ -98,7 +98,7 @@ export default function IndustryPage({ params }: { params: { slug: string } }) {
       </ol>
       <p className="mt-8"><Link href="/free-audit" className="btn btn-primary">Get Your Free Audit →</Link></p>
     </div></section>
-    <section className="bg-paper py-20"><div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
+    <section className="bg-paper py-14 sm:py-16 lg:py-20"><div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
       <div><SectionHead label="FAQs" title={`Questions from ${ind.name} Businesses`} /><Faq items={ind.faqs} /></div>
       <div><h3 className="mb-4 text-2xl font-bold">Get your free audit</h3><AuditForm compact /></div>
     </div></section>

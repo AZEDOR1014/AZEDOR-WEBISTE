@@ -45,7 +45,7 @@ body { @apply bg-white text-ink antialiased; }
   .eyebrow { @apply text-xs font-bold uppercase tracking-eyebrow; }
 
   /* ---- Sections: standard vertical rhythm. Heroes use .section-hero. */
-  .section { @apply py-20; }
+  .section { @apply py-14 sm:py-16 lg:py-20; }
   .section-hero { @apply py-16 lg:py-20; }
 
   /* ---- Form fields: 10px radius, hairline border, ink border on focus.

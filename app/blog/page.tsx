@@ -19,7 +19,7 @@ export default function BlogPage() {
       </div>
     </section>
     <BlogFilters posts={BLOG_POSTS} categories={BLOG_CATEGORIES} niches={BLOG_NICHES} guides={BLOG_NICHE_GUIDES} />
-    <section className="bg-paper py-20"><div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
+    <section className="bg-paper py-14 sm:py-16 lg:py-20"><div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
       <div><h2 className="text-3xl font-extrabold leading-snug sm:text-4xl">Read It. Then Find Your Own Leaks.</h2><p className="mt-4 leading-relaxed text-muted">The guides above show the system. A free audit shows what it would find in your business — your ads, reply speed, booking and follow-up, in writing.</p><p className="mt-6"><Link href="/free-audit" className="btn btn-primary">Get Your Free Audit →</Link></p></div>
       <div className="card"><p className="font-bold">New here? Start with these two.</p><ul className="mt-3 space-y-2 text-muted"><li>→ <Link href="/blog/missed-calls-cost-hvac-companies" className="font-bold text-ink underline">Missed Calls Cost HVAC Companies More Than You Think</Link></li><li>→ <Link href="/blog/how-to-reduce-no-shows-service-businesses" className="font-bold text-ink underline">How to Reduce No-Shows for Service Businesses</Link></li></ul></div>
     </div></section>

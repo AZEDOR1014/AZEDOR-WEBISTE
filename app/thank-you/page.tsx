@@ -28,7 +28,7 @@ export const metadata = {
 };
 export default function ThankYou() {
   return (
-    <section className="bg-paper py-24">
+    <section className="bg-paper py-16 sm:py-20 lg:py-24">
       <ThankYouGate />
     </section>
   );

@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (<>
     <section className="bg-ink bg-grid-dark py-16 text-white lg:py-20"><div className="mx-auto max-w-shell px-4 sm:px-6"><p className="text-xs font-bold uppercase tracking-[0.2em] text-lime">How It Works</p><h1 className="mt-4 max-w-3xl text-4xl font-extrabold leading-tight sm:text-5xl">From First Call to Booked Jobs in 4 Steps.</h1><p className="mt-4 max-w-2xl text-lg text-mutedDark">No booking calendar on this website. It starts with a free audit — then we design, build and improve your system with you.</p></div></section>
-    <section className="bg-tintTeal py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
+    <section className="bg-tintTeal py-14 sm:py-16 lg:py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
       <SectionHead label="The lead flow" title="How a Visitor Becomes a Customer" sub="The six-stage AZEDOR Growth System — Attract, Capture, Engage, Convert, Deliver, Retain — and what leaks at each stage." />
       <FunnelDiagram steps={JOURNEY} dark={false} />
       <div className="mx-auto mt-10 grid max-w-3xl gap-3 sm:grid-cols-2">
@@ -49,7 +49,7 @@ export default function Page() {
         ))}
       </div>
     </div></section>
-    <section className="py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
+    <section className="py-14 sm:py-16 lg:py-20"><div className="mx-auto max-w-shell px-4 sm:px-6">
       <SectionHead label="Our process" title="How We Build It" sub="Four steps, in order. You see the plan in writing before you commit to anything." />
       <ProcessSteps steps={[
         { n: "1", title: "Discover", text: "Your business, customer journey and problems — starting with your free audit." },
@@ -59,7 +59,7 @@ export default function Page() {
       ]} />
       <p className="mt-12"><Link href="/free-audit" className="btn btn-primary">Get Your Free Audit →</Link></p>
     </div></section>
-    <section className="bg-paper py-20"><div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
+    <section className="bg-paper py-14 sm:py-16 lg:py-20"><div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
       <div>
         <SectionHead label="Start here" title="What Happens After You Request the Audit" sub="Three short steps. No obligation at any of them." />
         <ol className="space-y-3">
