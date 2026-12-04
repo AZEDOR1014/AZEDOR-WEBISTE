@@ -100,10 +100,10 @@ export function FunnelDiagram({ steps, dark = true }: { steps: FunnelStep[]; dar
             color: st.text,
           }}
         >
-          <p className={`flex flex-nowrap items-center gap-1.5 whitespace-nowrap font-extrabold sm:gap-2 ${i === 2 ? "text-[11px] sm:text-base" : i >= 3 ? "text-xs sm:text-base" : "text-xs sm:text-lg"}`}>
+          <p className={`flex flex-wrap items-center gap-1.5 font-extrabold sm:flex-nowrap sm:gap-2 sm:whitespace-nowrap ${i === 2 ? "text-[11px] sm:text-base" : i >= 3 ? "text-xs sm:text-base" : "text-xs sm:text-lg"}`}>
             {(() => { const I = typeof st.icon === "string" ? FUNNEL_ICONS[st.icon] : st.icon; return I ? <I size={16} strokeWidth={2.5} className="shrink-0 sm:h-5 sm:w-5" /> : null; })()}
-            <span className="shrink-0">{i + 1}. {st.stage}</span>
-            <span className="shrink-0 font-semibold opacity-80">· {SHORT_SOLUTION[st.solution] ?? st.solution}</span>
+            <span className="sm:shrink-0">{i + 1}. {st.stage}</span>
+            <span className="font-semibold opacity-80 sm:shrink-0">· {SHORT_SOLUTION[st.solution] ?? st.solution}</span>
           </p>
           <hr className="my-2 border-t" style={{ borderColor: st.text, opacity: 0.3 }} />
           <p className="text-xs leading-relaxed opacity-90 sm:text-sm">{st.purpose}</p>

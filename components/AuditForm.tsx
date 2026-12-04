@@ -61,8 +61,11 @@ export default function AuditForm({ compact = false }: { compact?: boolean }) {
           </select>
         </div>
       </div>
-      {/* Honeypot: invisible to real visitors; bots that fill it are silently ignored server-side. */}
-      <div aria-hidden="true" className="absolute -left-[9999px] top-0 h-0 overflow-hidden">
+      {/* Honeypot: invisible to real visitors; bots that fill it are silently ignored server-side.
+          Visually hidden with sr-only (clipped 1px box), NOT pushed -9999px off-screen:
+          an off-screen absolute element widens the page on phones and causes
+          horizontal scrolling / clipped content. */}
+      <div aria-hidden="true" className="sr-only">
         <label htmlFor="af-company2">Company</label>
         <input id="af-company2" name="company2" tabIndex={-1} autoComplete="off" value={form.company2} onChange={(e) => set("company2", e.target.value)} />
       </div>
@@ -131,8 +134,11 @@ export function ContactForm() {
         </div>
         <div className="sm:col-span-2"><label htmlFor="cf-message" className="mb-1 block text-sm font-semibold">Message *</label><textarea id="cf-message" rows={5} className={input} value={form.message} onChange={(e) => set("message", e.target.value)} placeholder="How can we help?" required /></div>
       </div>
-      {/* Honeypot: invisible to real visitors; bots that fill it are silently ignored server-side. */}
-      <div aria-hidden="true" className="absolute -left-[9999px] top-0 h-0 overflow-hidden">
+      {/* Honeypot: invisible to real visitors; bots that fill it are silently ignored server-side.
+          Visually hidden with sr-only (clipped 1px box), NOT pushed -9999px off-screen:
+          an off-screen absolute element widens the page on phones and causes
+          horizontal scrolling / clipped content. */}
+      <div aria-hidden="true" className="sr-only">
         <label htmlFor="cf-company2">Company</label>
         <input id="cf-company2" name="company2" tabIndex={-1} autoComplete="off" value={form.company2} onChange={(e) => set("company2", e.target.value)} />
       </div>
