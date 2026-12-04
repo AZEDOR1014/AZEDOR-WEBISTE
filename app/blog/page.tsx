@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BLOG_POSTS, BLOG_CATEGORIES, BLOG_NICHES } from "@/lib/blog";
+import { BLOG_POSTS, BLOG_CATEGORIES, BLOG_NICHES, BLOG_NICHE_GUIDES } from "@/lib/blog";
 import { CtaBanner } from "@/components/Shared";
 import BlogFilters from "@/components/BlogFilters";
 
@@ -18,7 +18,7 @@ export default function BlogPage() {
         <p className="mt-4 text-lg text-mutedDark">Plain, honest advice on missed calls, AI agents, follow-up, bookings, reviews and lead generation — written for HVAC, salons, spas, home services, beauty, health, real estate and more. No jargon, no fluff. Where an article quotes published research, it names the source — see the Sources note at the end of each research article.</p>
       </div>
     </section>
-    <BlogFilters posts={BLOG_POSTS} categories={BLOG_CATEGORIES} niches={BLOG_NICHES} />
+    <BlogFilters posts={BLOG_POSTS} categories={BLOG_CATEGORIES} niches={BLOG_NICHES} guides={BLOG_NICHE_GUIDES} />
     <section className="bg-paper py-20"><div className="mx-auto grid max-w-shell items-start gap-10 px-4 sm:px-6 lg:grid-cols-2">
       <div><h2 className="text-3xl font-extrabold leading-snug sm:text-4xl">Read It. Then Find Your Own Leaks.</h2><p className="mt-4 leading-relaxed text-muted">The guides above show the system. A free audit shows what it would find in your business — your ads, reply speed, booking and follow-up, in writing.</p><p className="mt-6"><Link href="/free-audit" className="btn btn-primary">Get Your Free Audit →</Link></p></div>
       <div className="card"><p className="font-bold">New here? Start with these two.</p><ul className="mt-3 space-y-2 text-muted"><li>→ <Link href="/blog/missed-calls-cost-hvac-companies" className="font-bold text-ink underline">Missed Calls Cost HVAC Companies More Than You Think</Link></li><li>→ <Link href="/blog/how-to-reduce-no-shows-service-businesses" className="font-bold text-ink underline">How to Reduce No-Shows for Service Businesses</Link></li></ul></div>

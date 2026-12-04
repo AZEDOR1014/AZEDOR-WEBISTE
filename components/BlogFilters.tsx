@@ -2,35 +2,106 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import type { BlogPost } from "@/lib/blog";
+import type { BlogNicheGuide, BlogPost } from "@/lib/blog";
 
 type Props = {
   posts: BlogPost[];
   categories: string[];
   niches: string[];
+  guides: BlogNicheGuide[];
 };
 
-export default function BlogFilters({ posts, categories, niches }: Props) {
+// Per-niche categories map to the general categories used by the existing
+// posts, so older posts stay visible under their niche's own categories.
+// Future posts use the per-niche category directly (exact match first).
+const CATEGORY_MATCH: Record<string, string[]> = {
+  "Missed Emergency Calls": ["Missed Calls"],
+  "AI Receptionist": ["AI Agents"],
+  "Estimate Follow-up": ["Follow-up & CRM"],
+  "Maintenance Reminders": ["Follow-up & CRM", "Booking & No-Shows"],
+  "Reviews": ["Reviews & Google"],
+  "Missed Patient Calls": ["Missed Calls"],
+  "Empty Chairs": ["Lead Generation"],
+  "Instagram DMs": ["Follow-up & CRM"],
+  "Rebooking": ["Follow-up & CRM", "Lead Generation", "Booking & No-Shows"],
+  "No-Shows": ["Booking & No-Shows"],
+  "Empty Rooms": ["Lead Generation", "Booking & No-Shows"],
+  "Packages & Memberships": ["Lead Generation", "Follow-up & CRM"],
+  "Consultation Follow-up": ["Follow-up & CRM"],
+  "Qualification": ["Follow-up & CRM", "Lead Generation"],
+  "High-Value Treatments": ["Lead Generation"],
+  "Appointment Reminders": ["Booking & No-Shows"],
+  "Unqualified Leads": ["Lead Generation", "Follow-up & CRM"],
+  "Slow Replies": ["Missed Calls", "Follow-up & CRM"],
+  "Missed Viewings": ["Booking & No-Shows"],
+  "Follow-up": ["Follow-up & CRM"],
+  "Repeat Work": ["Follow-up & CRM", "Lead Generation"],
+  "Empty Bays": ["Lead Generation"],
+  "Service Reminders": ["Booking & No-Shows", "Follow-up & CRM"],
+  "Quote Follow-up": ["Follow-up & CRM"],
+  "Trial Follow-up": ["Follow-up & CRM", "Lead Generation"],
+  "Member Churn": ["Follow-up & CRM"],
+  "Inactive Members": ["Follow-up & CRM"],
+  "Class Reminders": ["Booking & No-Shows"],
+  "Unqualified Calls": ["Lead Generation", "Follow-up & CRM"],
+  "Prospect Follow-up": ["Follow-up & CRM"],
+  "Onboarding": ["Follow-up & CRM"],
+  "Low Enrolment": ["Lead Generation"],
+  "Slow Admissions": ["Follow-up & CRM"],
+  "Student Follow-up": ["Follow-up & CRM"],
+  "Slow Quotes": ["Missed Calls", "Follow-up & CRM"],
+  "One-off Jobs": ["Lead Generation"],
+  "Repeat Bookings": ["Follow-up & CRM", "Lead Generation"],
+  "Unqualified Inquiries": ["Lead Generation", "Follow-up & CRM"],
+  "Slow Booking": ["Booking & No-Shows"],
+  "Intake & Follow-up": ["Follow-up & CRM"],
+  "Seasonal Pipeline": ["Lead Generation", "Follow-up & CRM"],
+  "Retention": ["Follow-up & CRM"],
+};
+
+function matchesCategory(post: BlogPost, category: string): boolean {
+  if (category === "All") return true;
+  if (post.category === category) return true;
+  return (CATEGORY_MATCH[category] ?? []).includes(post.category);
+}
+
+export default function BlogFilters({ posts, categories, niches, guides }: Props) {
   const [category, setCategory] = useState("All");
   const [niche, setNiche] = useState("All");
 
-  const categoryCounts = useMemo(() => {
-    const counts: Record<string, number> = {};
-    for (const p of posts) counts[p.category] = (counts[p.category] ?? 0) + 1;
-    return counts;
-  }, [posts]);
-
   const nicheCounts = useMemo(() => {
     const counts: Record<string, number> = {};
+    for (const n of niches) counts[n] = 0;
     for (const p of posts) counts[p.niche] = (counts[p.niche] ?? 0) + 1;
     return counts;
-  }, [posts]);
+  }, [posts, niches]);
+
+  // When a niche is selected, show ONLY that niche's categories.
+  // When All is selected, show all categories.
+  const visibleCategories = useMemo(() => {
+    if (niche === "All") return categories;
+    return guides.find((g) => g.niche === niche)?.categories ?? [];
+  }, [niche, categories, guides]);
+
+  const categoryCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const c of visibleCategories) {
+      counts[c] = posts.filter(
+        (p) => (niche === "All" || p.niche === niche) && matchesCategory(p, c)
+      ).length;
+    }
+    return counts;
+  }, [posts, visibleCategories, niche]);
 
   const filtered = posts.filter(
     (p) =>
-      (category === "All" || p.category === category) &&
-      (niche === "All" || p.niche === niche)
+      (niche === "All" || p.niche === niche) && matchesCategory(p, category)
   );
+
+  const selectNiche = (n: string) => {
+    setNiche(n);
+    setCategory("All");
+  };
 
   const pill = (active: boolean) =>
     `rounded-full border px-3 py-1.5 text-sm font-bold ${
@@ -53,26 +124,28 @@ export default function BlogFilters({ posts, categories, niches }: Props) {
         </div>
 
         <div className="rounded-card border border-line bg-paper p-5">
-          <p className="text-sm font-bold">Browse by topic</p>
+          <p className="text-sm font-bold">Browse by business</p>
           <div className="mt-3 flex flex-wrap gap-2">
-            <button type="button" aria-pressed={category === "All"} onClick={() => setCategory("All")} className={pill(category === "All")}>
-              All topics ({posts.length})
+            <button type="button" aria-pressed={niche === "All"} onClick={() => selectNiche("All")} className={pill(niche === "All")}>
+              All businesses ({posts.length})
             </button>
-            {categories.map((c) => (
-              <button key={c} type="button" aria-pressed={category === c} onClick={() => setCategory(c)} className={pill(category === c)}>
-                {c} ({categoryCounts[c] ?? 0})
+            {niches.map((n) => (
+              <button key={n} type="button" aria-pressed={niche === n} onClick={() => selectNiche(n)} className={pill(niche === n)}>
+                {n} ({nicheCounts[n] ?? 0})
               </button>
             ))}
           </div>
 
-          <p className="mt-5 text-sm font-bold">Browse by business</p>
+          <p className="mt-5 text-sm font-bold">
+            {niche === "All" ? "Browse by topic" : `Topics for ${niche}`}
+          </p>
           <div className="mt-3 flex flex-wrap gap-2">
-            <button type="button" aria-pressed={niche === "All"} onClick={() => setNiche("All")} className={pill(niche === "All")}>
-              All businesses ({posts.length})
+            <button type="button" aria-pressed={category === "All"} onClick={() => setCategory("All")} className={pill(category === "All")}>
+              All topics ({niche === "All" ? posts.length : (nicheCounts[niche] ?? 0)})
             </button>
-            {niches.map((n) => (
-              <button key={n} type="button" aria-pressed={niche === n} onClick={() => setNiche(n)} className={pill(niche === n)}>
-                {n} ({nicheCounts[n] ?? 0})
+            {visibleCategories.map((c) => (
+              <button key={c} type="button" aria-pressed={category === c} onClick={() => setCategory(c)} className={pill(category === c)}>
+                {c} ({categoryCounts[c] ?? 0})
               </button>
             ))}
           </div>
@@ -84,9 +157,46 @@ export default function BlogFilters({ posts, categories, niches }: Props) {
           </p>
         </div>
 
+        <div className="mt-10">
+          <h2 className="text-2xl font-extrabold">Browse by niche</h2>
+          <p className="mt-2 text-muted">Every niche has different problems, so every niche has different topics. Pick your business to see its guides.</p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {guides.map((g) => {
+              const count = nicheCounts[g.niche] ?? 0;
+              const active = niche === g.niche;
+              return (
+                <button
+                  key={g.niche}
+                  type="button"
+                  onClick={() => selectNiche(g.niche)}
+                  aria-pressed={active}
+                  className={`card text-left ${active ? "ring-2 ring-ink" : ""}`}
+                >
+                  <span className="flex items-center justify-between gap-2">
+                    <span className="text-lg font-bold">{g.niche}</span>
+                    <span className="whitespace-nowrap text-sm font-bold text-muted">
+                      {count === 0 ? "Coming soon" : count === 1 ? "1 guide" : `${count} guides`}
+                    </span>
+                  </span>
+                  <span className="mt-2 block text-sm leading-relaxed text-muted">{g.blurb}</span>
+                  <span className="mt-3 flex flex-wrap gap-1.5">
+                    {g.categories.map((c) => (
+                      <span key={c} className="rounded-full bg-paper px-2.5 py-1 text-xs font-bold text-ink">{c}</span>
+                    ))}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
         {filtered.length === 0 ? (
           <div className="card mt-8">
-            <p className="font-bold">No guides in this combination yet.</p>
+            <p className="font-bold">
+              {niche !== "All" && (nicheCounts[niche] ?? 0) === 0
+                ? `No guides for ${niche} yet — new guides are added every day.`
+                : "No guides in this combination yet."}
+            </p>
             <p className="mt-1 text-sm text-muted">Try another topic or business. New guides are added every day.</p>
             <p className="mt-4">
               <button

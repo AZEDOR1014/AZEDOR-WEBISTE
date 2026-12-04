@@ -947,5 +947,104 @@ export const BLOG_CATEGORIES: string[] = [
 export const BLOG_NICHES: string[] = [
   "HVAC",
   "Salon",
+  "Spa",
+  "Beauty & Aesthetics",
+  "Dental & Healthcare",
+  "Real Estate",
+  "Home Services",
+  "Automotive",
+  "Gyms & Fitness",
+  "Coaches & Consultants",
+  "Education & Training",
+  "Cleaning",
+  "Legal",
+  "Accounting",
   "All Service Businesses",
+];
+
+export type BlogNicheGuide = {
+  niche: string;
+  blurb: string;
+  categories: string[];
+};
+
+// Per-niche categories. Each niche has different problems (from lib/data.ts
+// INDUSTRIES), so each niche has different categories. Blurbs are one short
+// plain-English line about that niche's main problem, taken from lib/data.ts.
+export const BLOG_NICHE_GUIDES: BlogNicheGuide[] = [
+  {
+    niche: "HVAC",
+    blurb: "Emergency calls go unanswered while techs are on a job, estimates sit with no follow-up, and maintenance customers are forgotten.",
+    categories: ["Missed Emergency Calls", "Estimate Follow-up", "Maintenance Reminders", "Reviews & Google", "AI Receptionist"],
+  },
+  {
+    niche: "Salon",
+    blurb: "Empty chairs, slow Instagram replies, and clients who visit once and never come back.",
+    categories: ["Empty Chairs", "Instagram DMs", "Rebooking", "No-Shows", "Reviews"],
+  },
+  {
+    niche: "Spa",
+    blurb: "Empty rooms and one-time visitors — bookings, reminders and rebooking that bring clients back.",
+    categories: ["Empty Rooms", "Rebooking", "Packages & Memberships", "No-Shows", "Reviews"],
+  },
+  {
+    niche: "Beauty & Aesthetics",
+    blurb: "Consultation enquiries go cold, price shoppers take up the diary, and no one follows up after a consultation.",
+    categories: ["Consultation Follow-up", "Qualification", "High-Value Treatments", "Reviews"],
+  },
+  {
+    niche: "Dental & Healthcare",
+    blurb: "Missed patient calls, no-shows that leave chairs empty, and admin work that eats the day.",
+    categories: ["Missed Patient Calls", "No-Shows", "Appointment Reminders", "Reviews"],
+  },
+  {
+    niche: "Real Estate",
+    blurb: "Unqualified leads, slow replies, and missed viewings that lose buyers and sellers.",
+    categories: ["Unqualified Leads", "Slow Replies", "Missed Viewings", "Follow-up"],
+  },
+  {
+    niche: "Home Services",
+    blurb: "Missed enquiries while on a job, forgotten quotes, and no repeat work from past customers.",
+    categories: ["Missed Calls", "Estimate Follow-up", "Repeat Work", "Reviews"],
+  },
+  {
+    niche: "Automotive",
+    blurb: "Empty service bays, missed service reminders, and slow quotes that send drivers elsewhere.",
+    categories: ["Empty Bays", "Service Reminders", "Quote Follow-up", "Reviews"],
+  },
+  {
+    niche: "Gyms & Fitness",
+    blurb: "Trial enquiries go unanswered, members stop coming, and cancellations happen quietly.",
+    categories: ["Trial Follow-up", "Member Churn", "Inactive Members", "Class Reminders"],
+  },
+  {
+    niche: "Coaches & Consultants",
+    blurb: "Unqualified discovery calls, no-shows, and follow-up written late at night.",
+    categories: ["Unqualified Calls", "No-Shows", "Prospect Follow-up", "Onboarding"],
+  },
+  {
+    niche: "Education & Training",
+    blurb: "Low enrolment, manual admissions, and student enquiries answered days late.",
+    categories: ["Low Enrolment", "Slow Admissions", "Student Follow-up"],
+  },
+  {
+    niche: "Cleaning",
+    blurb: "Slow quote replies, one-off cleans with no repeat booking, and no-shows that leave slots empty.",
+    categories: ["Slow Quotes", "One-off Jobs", "No-Shows", "Repeat Bookings"],
+  },
+  {
+    niche: "Legal",
+    blurb: "Unqualified enquiries, slow consultation booking, and intake notes scattered in three places.",
+    categories: ["Unqualified Inquiries", "Slow Booking", "Intake & Follow-up"],
+  },
+  {
+    niche: "Accounting",
+    blurb: "Seasonal rush then quiet months, manual onboarding, and quotes with no follow-up.",
+    categories: ["Seasonal Pipeline", "Onboarding", "Quote Follow-up", "Retention"],
+  },
+  {
+    niche: "All Service Businesses",
+    blurb: "Leads arrive then disappear, booking takes too long, and happy customers are never invited back.",
+    categories: ["AI Agents", "Missed Calls", "Follow-up & CRM", "Reviews & Google", "Booking & No-Shows", "Lead Generation"],
+  },
 ];
