@@ -15,6 +15,7 @@ import AuditForm from "@/components/AuditForm";
 export const metadata: Metadata = {
   title: "AI Marketing Agency for Service Businesses in the USA | AZEDOR",
   description: "AZEDOR builds customized marketing, CRM and AI automation systems for service-based businesses. More leads, more customers, less manual work.",
+  alternates: { canonical: "https://azedor.com/" },
 };
 
 const PROBLEMS = [
