@@ -80,7 +80,7 @@ export default function DashboardPanel() {
             <r.icon className="shrink-0 text-lime" size={18} />
             <div className="min-w-0 flex-1">
               <p className="text-sm font-semibold text-white">{r.label}</p>
-              <p className="truncate text-xs text-mutedDark">{r.detail}</p>
+              <p className="line-clamp-1 text-xs text-mutedDark">{r.detail}</p>
             </div>
             <span className="shrink-0 text-[11px] text-mutedDark">{r.time}</span>
           </div>

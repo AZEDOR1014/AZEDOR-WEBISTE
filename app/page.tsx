@@ -43,8 +43,8 @@ export default function Home() {
     <>
       {/* 1. Hero */}
       <section className="bg-ink bg-grid-dark py-16 text-white lg:py-24">
-        <div className="mx-auto grid max-w-shell items-start gap-12 px-4 sm:px-6 lg:grid-cols-2">
-          <div>
+        <div className="mx-auto grid max-w-shell grid-cols-1 items-start gap-12 px-4 sm:px-6 lg:grid-cols-2">
+          <div className="min-w-0">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-lime">AI Marketing &amp; Business Automation</p>
             <h1 className="mt-4 text-4xl font-extrabold leading-[1.12] sm:text-6xl lg:text-[72px]">More Leads. More Customers. <span className="text-lime">Less Manual Work.</span></h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-mutedDark">Custom marketing, CRM and AI automation for service businesses. More customers. Less manual work.</p>
@@ -80,7 +80,7 @@ export default function Home() {
               <Link href="/free-audit" className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-lime hover:underline">Get Your Free Audit <ArrowRight size={15} /></Link>
             </div>
           </div>
-          <div>
+          <div className="min-w-0">
             <DashboardPanel />
             <p className="mt-3 text-center text-xs leading-relaxed text-mutedDark">Interactive demonstration — an illustrative workflow, not a real client&apos;s live data.</p>
           </div>
