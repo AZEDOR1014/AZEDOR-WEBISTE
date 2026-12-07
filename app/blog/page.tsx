@@ -4,9 +4,25 @@ import { BLOG_POSTS, BLOG_CATEGORIES, BLOG_NICHES, BLOG_NICHE_GUIDES } from "@/l
 import { CtaBanner } from "@/components/Shared";
 import BlogFilters from "@/components/BlogFilters";
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://azedor-website.vercel.app";
+
 export const metadata: Metadata = {
   title: "Blog — Marketing, AI and Automation for Service Businesses | AZEDOR",
   description: "Plain, practical guides for all service businesses in the USA — HVAC, salons, spas, home services, beauty, health, real estate and more. Missed calls, AI agents, follow-up, bookings, reviews and lead generation.",
+  alternates: { canonical: `${SITE_URL}/blog` },
+  openGraph: {
+    type: "website",
+    url: `${SITE_URL}/blog`,
+    title: "Blog — Marketing, AI and Automation for Service Businesses | AZEDOR",
+    description: "Plain, practical guides for all service businesses in the USA — HVAC, salons, spas, home services, beauty, health, real estate and more. Missed calls, AI agents, follow-up, bookings, reviews and lead generation.",
+    images: [{ url: `${SITE_URL}/images/azedor-og.png`, width: 1200, height: 630, alt: "AZEDOR — Automate. Grow. Scale." }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Blog — Marketing, AI and Automation for Service Businesses | AZEDOR",
+    description: "Plain, practical guides for all service businesses in the USA — HVAC, salons, spas, home services, beauty, health, real estate and more. Missed calls, AI agents, follow-up, bookings, reviews and lead generation.",
+    images: [`${SITE_URL}/images/azedor-og.png`],
+  },
 };
 
 export default function BlogPage() {

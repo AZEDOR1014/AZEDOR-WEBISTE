@@ -8,11 +8,32 @@ import ConversationDiagram from "@/components/ConversationDiagram";
 import Faq from "@/components/Faq";
 import AuditForm from "@/components/AuditForm";
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://azedor-website.vercel.app";
+
 export function generateStaticParams() { return SOLUTIONS.map((s) => ({ slug: s.slug })); }
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const s = SOLUTIONS.find((x) => x.slug === params.slug);
   if (!s) return {};
-  return { title: `${s.name} for Service Businesses | AZEDOR`, description: s.sub };
+  const url = `${SITE_URL}/solutions/${s.slug}`;
+  const title = `${s.name} for Service Businesses | AZEDOR`;
+  return {
+    title,
+    description: s.sub,
+    alternates: { canonical: url },
+    openGraph: {
+      type: "website",
+      url,
+      title,
+      description: s.sub,
+      images: [{ url: `${SITE_URL}/images/azedor-og.png`, width: 1200, height: 630, alt: "AZEDOR — Automate. Grow. Scale." }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: s.sub,
+      images: [`${SITE_URL}/images/azedor-og.png`],
+    },
+  };
 }
 
 /** Which stage of the six-stage Growth System this solution serves. */
