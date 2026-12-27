@@ -2564,6 +2564,71 @@ export const BLOG_NICHES: string[] = [
   "All Service Businesses",
 ];
 
+BLOG_POSTS.push(
+  {
+    slug: "how-to-qualify-med-spa-leads",
+    title: "How to Qualify Med Spa Leads Before They Book a Consultation",
+    keyword: "how to qualify med spa leads",
+    description: "Learn how to qualify med spa leads with a few kind questions about treatment, timing, and readiness, so your consultation calendar fills with the right clients.",
+    date: "2026-12-27",
+    dateLabel: "December 27, 2026",
+    readTime: "5 min read",
+    tag: "Beauty & Aesthetics",
+    category: "Qualification",
+    niche: "Beauty & Aesthetics",
+    summary: "Not every med spa inquiry is ready for a consultation. A few short questions about the treatment, the timing, and what the client wants help the right people book, and give everyone else a helpful next step.",
+    answer: "To qualify med spa leads, ask a few short questions before booking: which treatment or concern brought them in, whether they are new or returning, when they hope to come in, and whether they want pricing guidance first. Then route each person to a consultation, a helpful answer, or a human follow-up.",
+    ctaPrimary: { label: "Get Your Free Audit", href: "/free-audit" },
+    ctaSecondary: { label: "See the Conversation AI Agent", href: "/solutions/conversation-ai-agent" },
+    faqs: [
+      { q: "What questions should a med spa ask before booking a consultation?", a: "Ask which treatment or concern brought them in, whether they are new or returning, when they hope to come in, and whether they want pricing guidance first. Keep it short. Deeper health questions belong in your proper intake process with your provider, not in a first chat or form." },
+      { q: "Will qualification questions scare med spa leads away?", a: "Not if the questions are short, kind, and easy to answer on a phone. People expect a few questions before a consultation. What scares leads away is a long form, medical questions too early, or silence after they inquire." },
+      { q: "Should price shoppers be allowed to book a consultation?", a: "That is your choice, but be clear about it. If a consultation is for people ready to discuss a treatment plan, say so, and give price shoppers a helpful answer or a starting-price guide first. Clear expectations protect your calendar and respect the client." },
+      { q: "Can qualification be automated?", a: "Yes, for the first questions and the routing. A Conversation AI Agent can ask the short questions, offer consultation times to people who fit, and pass medical or sensitive questions to your team. A person should always handle clinical decisions." },
+    ],
+    sections: [
+      { type: "p", text: "Your ads are working. Inquiries come in from Instagram, your website, and Google. But your consultation calendar fills with people who only wanted a price, people asking about a treatment you do not offer, and people who never show up. Meanwhile, a client who is ready to book waits too long for a reply and goes elsewhere. Learning how to qualify med spa leads fixes this without turning anyone away rudely." },
+      { type: "h2", text: "Why Qualifying Med Spa Leads Matters" },
+      { type: "p", text: "A consultation slot is valuable time. Your provider prepares, your room is held, and another client could have used that hour. When unqualified inquiries take those slots, your team spends the day on conversations that were never going to become treatments." },
+      { type: "p", text: "Qualification is not about making people prove they are worthy of your time. It is about routing each person correctly. Some people are ready to book. Some need a simple answer first. Some need a human to review their question. A few short questions tell you which path fits." },
+      { type: "h2", text: "The Four Questions to Ask First" },
+      { type: "p", text: "Keep the first step light. These four questions work on a website form, in Instagram DMs, or in a text conversation." },
+      { type: "ol", items: [
+        "Which treatment or concern brought you here? Give a short list of the services you actually offer, plus an option for not sure yet.",
+        "Are you a new or returning client? Returning clients may need a shorter path straight to booking.",
+        "When are you hoping to come in? This week, this month, or just researching are all honest answers, and each one needs a different follow-up.",
+        "Would you like pricing guidance before booking? Some people need a starting range before they can decide. Answering that early saves a wasted slot later.",
+      ] },
+      { type: "p", text: "Use tap-to-choose answers where you can. Tapping is easy on a phone, and clear answers are easy for your team, or your automation, to act on. Leave one optional box for anything else the client wants you to know." },
+      { type: "h2", text: "What Not to Ask Too Early" },
+      { type: "p", text: "A first chat is not a medical intake. Do not ask detailed health questions, diagnose a concern, promise a result, or approve a treatment in a form or a DM. Those decisions belong to your provider in a proper consultation and intake process." },
+      { type: "p", text: "If someone raises a medical question early, thank them, explain that your provider will cover it in the consultation, and pass the conversation to a person on your team. That protects the client, protects your business, and still feels helpful." },
+      { type: "h2", text: "Route Each Lead to the Right Next Step" },
+      { type: "p", text: "Questions only help if each answer leads somewhere clear. Set up three simple paths." },
+      { type: "ul", items: [
+        "Ready and a good fit: offer two consultation times and let them book right away. Do not make a ready client wait for a callback.",
+        "Interested but not ready: send a helpful answer, a starting-price guide if you share one, and a short follow-up message in a few days.",
+        "Needs a human: medical questions, complaints, and anything sensitive go straight to your team, with the answers already collected attached.",
+      ] },
+      { type: "p", text: "Everyone gets a reply, and nobody gets ignored. The difference is that your consultation calendar now holds people who are ready to talk about a treatment plan." },
+      { type: "h2", text: "Reply Fast, Then Follow Up" },
+      { type: "p", text: "Qualification works best with speed. A lead who asks about a treatment today is comparing you with other med spas today. A fast first reply, with the four questions built in, keeps the conversation with you." },
+      { type: "p", text: "Then follow up on the people who did not book. A short message a few days later, naming the treatment they asked about and offering a time, brings back many quiet leads. Keep every lead in your CRM with their answers, so your team can see who is ready, who is researching, and who needs a call. That is where CRM and sales automation earns its place: no lead depends on someone remembering a DM." },
+      { type: "h2", text: "A Simple Weekly Check" },
+      { type: "ol", items: [
+        "Count new inquiries, consultations booked, and consultations that showed up.",
+        "Look at the no-shows. Were they qualified before booking, or did they book with no questions at all?",
+        "Read a few conversations. Are the questions short and kind, or long and cold?",
+        "Check that medical questions reached a person quickly.",
+      ] },
+      { type: "p", text: "Small fixes each week, such as clearer service options or a faster first reply, steadily improve the quality of your calendar." },
+      { type: "h2", text: "Fill Your Calendar With the Right Consultations" },
+      { type: "p", text: "You do not need more inquiries if the ones you have are going to waste. Ask four short questions, route each person kindly, reply fast, and follow up in your CRM. Your providers spend their time with clients who are ready, and every other lead still feels looked after." },
+      { type: "p", text: "Start with a Free Lead-Leak Audit to see where your inquiries are leaking, then look at the Conversation AI Agent to ask these questions and book consultations around the clock." },
+    ],
+  },
+);
+
 export type BlogNicheGuide = {
   niche: string;
   blurb: string;
