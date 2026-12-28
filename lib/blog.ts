@@ -2629,6 +2629,73 @@ BLOG_POSTS.push(
   },
 );
 
+BLOG_POSTS.push(
+  {
+    slug: "missed-call-text-back-home-services",
+    title: "Missed Call Text Back for Home Services: Turn Missed Calls Into Booked Jobs",
+    keyword: "missed call text back for home services",
+    description: "A missed call text back for home services sends a fast text when you cannot answer, so plumbing, electrical, roofing, and repair leads stay with you instead of calling the next company.",
+    date: "2026-12-28",
+    dateLabel: "December 28, 2026",
+    readTime: "5 min read",
+    tag: "Home Services",
+    category: "Missed Calls",
+    niche: "Home Services",
+    summary: "You cannot answer the phone with your hands in a panel, on a roof, or under a sink. A missed call text back replies in seconds, asks what the caller needs, and keeps the job from going to the next company on the list.",
+    answer: "A missed call text back for home services automatically texts anyone whose call you miss, within seconds. The message apologizes, names your business, and asks what they need help with. The caller replies by text, you collect the job details, and the lead is saved in your CRM for follow-up.",
+    ctaPrimary: { label: "Get Your Free Audit", href: "/free-audit" },
+    ctaSecondary: { label: "See the Conversation AI Agent", href: "/solutions/conversation-ai-agent" },
+    faqs: [
+      { q: "What is a missed call text back for home services?", a: "It is an automatic text sent seconds after a call goes unanswered. The text says sorry we missed you, names your business, and asks what the caller needs. The conversation continues by text, so the lead does not disappear just because you were on a job." },
+      { q: "Does a missed call text back replace answering the phone?", a: "No. Answering live is still best, and a calling AI agent or receptionist can help with that. Text back is the safety net for the calls nobody can take: after hours, during a job, or when two calls come in at once." },
+      { q: "What should the first text say?", a: "Keep it short and human: your business name, a quick apology, and one open question about the job. For example, sorry we missed your call, this is [Business Name], what can we help with today? Then reply fast when they answer." },
+      { q: "Can the text conversation book the job?", a: "Yes. The replies can collect the problem, the address area, and how urgent it is, then offer appointment times or pass the lead to your team with everything attached. Every conversation is saved in your CRM so nothing depends on memory." },
+    ],
+    sections: [
+      { type: "p", text: "The phone rings while you are on a ladder, under a sink, or driving between jobs. By the time you call back, the homeowner has already booked someone else. A missed call text back for home services fixes that moment: the caller gets a text within seconds, and the conversation stays with your business instead of moving to the next name on Google." },
+      { type: "h2", text: "Why Missed Calls Hurt Home Services Most" },
+      { type: "p", text: "Homeowners usually call because something is wrong right now: a leak, no heat, a broken door, a dead outlet. They are not planning to shop around for a week. They call the first few companies they find, and the one that responds first often gets the job." },
+      { type: "p", text: "Your team cannot always answer. Technicians are on jobs, the office may be one person, and evenings and weekends still bring urgent calls. Voicemail does not solve it, because many callers hang up and dial the next company rather than leave a message and wait." },
+      { type: "h2", text: "How a Missed Call Text Back Works" },
+      { type: "ol", items: [
+        "A call comes in and nobody can answer, or it arrives after hours.",
+        "Within seconds, the caller receives a text from your business number: a quick apology and a question about what they need.",
+        "The caller replies by text with the problem. Most people will text back even when they would never leave a voicemail.",
+        "The conversation collects the details you need: the job, the area, how urgent it is, and the best time for a visit.",
+        "The lead is saved in your CRM with the full conversation, and your team gets an alert to book or call back.",
+      ] },
+      { type: "p", text: "The whole point is speed. A text that arrives while the homeowner is still holding the phone feels like a real response. A callback two hours later feels like an afterthought, and by then the job may already be gone." },
+      { type: "callout", title: "Words that work", text: "\"Hi, this is [Business Name] — sorry we missed your call, we are on a job right now. What can we help with? Reply here and we will get you booked in.\"" },
+      { type: "h2", text: "What to Collect in the Text Conversation" },
+      { type: "p", text: "A good text back does more than say sorry. It moves the lead toward a booked visit. Ask for the few details your team needs to act:" },
+      { type: "ul", items: [
+        "What is the problem, in the caller's own words?",
+        "Which town or area is the home in, so you know it is inside your service area?",
+        "How urgent is it: today, this week, or whenever suits?",
+        "What times work for a visit, and is a phone call better for anything complicated?",
+      ] },
+      { type: "p", text: "Keep each message short and ask one thing at a time. A homeowner with water on the floor does not want a long form. They want to know someone has heard them and help is being arranged." },
+      { type: "h2", text: "After Hours Is Where Text Back Earns Its Keep" },
+      { type: "p", text: "Evenings, weekends, and holidays are when home problems feel worst and offices are closed. A missed call text back answers at those hours without anyone sitting by the phone. The caller explains the problem, gets a clear next step, and your team starts the morning with real leads already in the CRM instead of a list of unknown numbers." },
+      { type: "p", text: "Set honest expectations in the message. If you offer emergency service, say so and explain how it works. If you open at 8am, say the team will confirm first thing. A clear promise you keep builds more trust than silence." },
+      { type: "h2", text: "Connect Text Back to Your CRM and Follow-Up" },
+      { type: "p", text: "A text conversation that lives only on one phone is easy to lose. Save every missed call, reply, and outcome in your CRM. Then follow-up becomes simple: if a caller goes quiet, send a short check-in the next day. If they book, send reminders before the visit. If the job is done, ask for a Google review while the good work is fresh." },
+      { type: "p", text: "This is where CRM and sales automation helps a small team act like a big one. Nobody has to remember which number called on Tuesday. The system remembers, and your team just works the list." },
+      { type: "h2", text: "A Simple Weekly Check" },
+      { type: "ol", items: [
+        "Count missed calls, text replies, and jobs booked from those replies.",
+        "Read a few conversations. Does the first text sound like a person from your business?",
+        "Check response times after a caller replies. A fast first text loses its power if the next reply takes hours.",
+        "Look for repeat questions and add clear answers to your messages or website.",
+      ] },
+      { type: "p", text: "You do not need perfect numbers to start. You need to see the leaks: calls missed, replies unanswered, and leads with no follow-up. Fix one leak at a time." },
+      { type: "h2", text: "Stop Losing Jobs You Already Earned" },
+      { type: "p", text: "Every missed call is a homeowner who already chose to contact you. A missed call text back for home services protects that choice with a fast, helpful reply, day or night, while your team stays focused on the job in front of them." },
+      { type: "p", text: "Start with a Free Lead-Leak Audit to see where your calls and leads are leaking, then look at the Conversation AI Agent to answer missed calls by text and book more of the jobs already coming your way." },
+    ],
+  },
+);
+
 export type BlogNicheGuide = {
   niche: string;
   blurb: string;
