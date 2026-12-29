@@ -2696,6 +2696,76 @@ BLOG_POSTS.push(
   },
 );
 
+BLOG_POSTS.push(
+  {
+    slug: "reduce-no-shows-coaching-calls",
+    title: "How to Reduce No-Shows on Coaching Calls Without Chasing Prospects",
+    keyword: "how to reduce no-shows on coaching calls",
+    description: "Learn how to reduce no-shows on coaching calls with clear booking, fast confirmation, helpful reminders, easy rescheduling, and kind follow-up that brings prospects back.",
+    date: "2026-12-29",
+    dateLabel: "December 29, 2026",
+    readTime: "5 min read",
+    tag: "Coaches & Consultants",
+    category: "No-Shows",
+    niche: "Coaches & Consultants",
+    summary: "A booked discovery call that nobody attends wastes your best selling time. Clear expectations at booking, a fast confirmation, short reminders, and an easy way to reschedule help the right prospects show up prepared.",
+    answer: "To reduce no-shows on coaching calls, confirm every booking right away with the date, time, time zone, and meeting link. Send a reminder the day before and a short one before the call, include an easy reschedule link, and follow up kindly once if the prospect still misses it.",
+    ctaPrimary: { label: "Get Your Free Audit", href: "/free-audit" },
+    ctaSecondary: { label: "See CRM & Sales Automation", href: "/solutions/crm-sales-automation" },
+    faqs: [
+      { q: "How many reminders should a coaching call get?", a: "Three touches work well for most coaches: a confirmation right after booking, a reminder the day before, and a short reminder shortly before the call. Every message should carry the time, the time zone, the meeting link, and a reschedule link, so the prospect never has to search for them." },
+      { q: "What should I do when a prospect no-shows a coaching call?", a: "Wait a short while in case they are running late, then send one kind message with a rebooking link. Keep it free of blame, because life happens. If there is no reply, one later follow-up is enough before you move them to longer-term follow-up." },
+      { q: "Does easy rescheduling increase no-shows?", a: "No, it usually does the opposite. A prospect who can move the call in a couple of taps will reschedule instead of silently disappearing. You keep the conversation, and your calendar shows the truth instead of holding a slot nobody will use." },
+      { q: "Can reminders and no-show follow-up be automated?", a: "Yes. Confirmations, reminders, reschedule links, and the first no-show message can all run automatically from your CRM. Automation handles the timing and the links, while you step in personally when a prospect replies with a real question." },
+    ],
+    sections: [
+      { type: "p", text: "You set aside an hour, prepared your notes, and opened the meeting room. Nobody came. Learning how to reduce no-shows on coaching calls matters because a discovery call is where your next client is won, and an empty slot cannot be sold twice. The good news is that most no-shows are not rude people. They forgot, got confused about the time, lost the link, or booked in a hopeful moment and then felt unsure. Each of those causes has a simple fix." },
+      { type: "h2", text: "Why Prospects Miss Coaching Calls" },
+      { type: "p", text: "A free call costs nothing to book, so it can feel like it costs nothing to skip. If the booking page never said what the call covers, how long it lasts, or what happens next, the prospect has little reason to protect the time. A long gap between booking and the call makes it worse, because the problem that felt urgent on Monday feels smaller by the following week." },
+      { type: "p", text: "Confusion causes its share too. Time zones trip up prospects who book across the country. Meeting links buried in an old email thread get lost. And when rescheduling means sending an awkward apology email, many people choose silence instead. Your system should remove every one of those small reasons to disappear." },
+      { type: "h2", text: "Set Clear Expectations at Booking" },
+      { type: "p", text: "Start on the booking page itself. Say plainly what the call is, how long it takes, who it is for, and what the prospect will leave with. A clear promise, such as mapping their biggest challenge and the next step, gives the call a value worth showing up for." },
+      { type: "ul", items: [
+        "Name the call clearly, so a discovery call does not sound like a vague chat.",
+        "State the length, and keep it. A call that runs long teaches prospects to avoid the next one.",
+        "Ask two or three short questions at booking, so the prospect invests a little effort and you arrive prepared.",
+        "Offer times soon after booking where you can, while their interest is still warm.",
+      ] },
+      { type: "p", text: "Those booking questions help you as well. You learn the prospect's goal and timeline before the call, so the conversation starts at the right place instead of spending ten minutes on basics." },
+      { type: "h2", text: "Confirm Fast, Then Remind Twice" },
+      { type: "p", text: "The moment someone books, send a confirmation. It should repeat the date, the time with the time zone spelled out, the meeting link, and one line about what to expect. A prospect who can find everything in one message is a prospect who can show up without friction." },
+      { type: "ol", items: [
+        "Right after booking: confirmation with date, time, time zone, meeting link, and what the call covers.",
+        "The day before: a friendly reminder with the link again, plus a small prep step, such as noting the one result they most want.",
+        "Shortly before the call: a short message with the link, so joining takes one tap.",
+      ] },
+      { type: "callout", title: "Words that work", text: "\"Hi Sarah, looking forward to our call tomorrow at 2:00pm Eastern. Here is your meeting link: [link]. If that time no longer works, you can pick a new one here: [reschedule link].\"" },
+      { type: "p", text: "Notice what that reminder does. It sounds like a person, it repeats the time zone, and it makes rescheduling feel normal rather than shameful. That tone gets replies instead of silence." },
+      { type: "h2", text: "Make Rescheduling Easier Than Disappearing" },
+      { type: "p", text: "Every confirmation and reminder should carry a reschedule link. When a prospect's day falls apart, one tap moves the call and keeps the relationship alive. Without that link, the same prospect goes quiet, and you lose both the slot and the lead." },
+      { type: "p", text: "Treat a reschedule as a good sign. It means the prospect still wants the conversation. Thank them, confirm the new time, and let the reminder sequence run again for the new slot." },
+      { type: "h2", text: "Follow Up Once, Kindly, After a No-Show" },
+      { type: "p", text: "Some calls will still be missed. Wait a little while in case the prospect is running late, then send one warm message. No blame, no lecture. Life happens, and a kind note keeps the door open." },
+      { type: "callout", title: "Words that work", text: "\"Hi Sarah, sorry we missed each other today — hope everything is okay. If you would still like to talk, here is my calendar to pick a new time: [booking link].\"" },
+      { type: "p", text: "If there is no reply, send one more short follow-up a few days later, then move the prospect into longer-term follow-up with helpful content. Chasing beyond that rarely wins clients and can harm your reputation. Mark the no-show in your CRM either way, so you can see patterns over time." },
+      { type: "h2", text: "Track Your Show Rate Every Week" },
+      { type: "ol", items: [
+        "Count calls booked, calls attended, reschedules, and no-shows each week.",
+        "Work out your show rate: calls attended divided by calls booked.",
+        "Check where no-shows came from. One ad, one page, or one long booking gap may be the real problem.",
+        "Read your reminder messages once a month. Do they still sound like you?",
+      ] },
+      { type: "p", text: "You do not need perfect numbers. You need to see whether each change helps. If show rates rise after you add the day-before reminder, keep it. If one traffic source sends people who never attend, fix the expectations on that page." },
+      { type: "h2", text: "Let Automation Carry the Timing" },
+      { type: "p", text: "Confirmations, reminders, reschedule links, and the first no-show message are timing work, and timing work is exactly what automation does well. With CRM and sales automation, every booking triggers the same helpful sequence, every reply is saved against the prospect's record, and you are alerted when a real person needs a personal answer. A Conversation AI Agent can also answer pre-call questions in chat or messages, so small doubts get cleared before they become a no-show." },
+      { type: "p", text: "That leaves you free to do the part only you can do: run a great call with a prepared prospect who actually showed up." },
+      { type: "h2", text: "Fill Your Calendar With People Who Show Up" },
+      { type: "p", text: "Reducing no-shows is not about pressure. It is about clarity at booking, a fast confirmation, two helpful reminders, an easy reschedule, and one kind follow-up when life gets in the way. Put that sequence in place once, and every future booking benefits." },
+      { type: "p", text: "Start with a Free Lead-Leak Audit to see where your prospects are leaking, then look at CRM & Sales Automation to run your confirmations, reminders, and follow-up without manual chasing." },
+    ],
+  },
+);
+
 export type BlogNicheGuide = {
   niche: string;
   blurb: string;
