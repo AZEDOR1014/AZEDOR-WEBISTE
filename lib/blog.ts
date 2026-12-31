@@ -2830,6 +2830,73 @@ BLOG_POSTS.push(
   },
 );
 
+
+BLOG_POSTS.push(
+  {
+    slug: "how-to-get-salon-clients-to-rebook",
+    title: "How to Get Salon Clients to Rebook Before They Leave",
+    keyword: "how to get salon clients to rebook",
+    description: "How to get salon clients to rebook: ask at the chair, name the right week for each service, offer two real times, and follow up kindly with anyone who leaves without a date.",
+    date: "2026-12-31",
+    dateLabel: "December 31, 2026",
+    readTime: "5 min read",
+    tag: "Salon",
+    category: "Rebooking",
+    niche: "Salon",
+    summary: "A happy client who leaves without a next appointment often means to book later, then forgets until her hair is overdue and your best times are gone. A simple rebooking habit fills chairs weeks ahead.",
+    answer: "To get salon clients to rebook, ask while the client is still in the chair and happy with the result. Name the week her service will need refreshing, offer two real times in that week, and confirm the booking before she leaves. For anyone who says no, send one helpful reminder shortly before she is due.",
+    ctaPrimary: { label: "Get Your Free Audit", href: "/free-audit" },
+    ctaSecondary: { label: "See CRM & Sales Automation", href: "/solutions/crm-sales-automation" },
+    faqs: [
+      { q: "When is the best time to ask a salon client to rebook?", a: "Ask during the appointment, while the client can see the result in the mirror and is happy with it. Mention the return week early, then offer two specific times before checkout. Asking only at the front desk, while she is paying and rushing out, is the hardest moment." },
+      { q: "How far ahead should salon clients rebook?", a: "Match the gap to the service. Short cuts and root color usually need a sooner return than long layers or balayage. Agree a normal gap for each service with your team, write it on the client record, and adjust it for each client's hair and habits." },
+      { q: "What if a salon client says she will book later?", a: "Do not push. Offer to hold a time briefly, or agree that you will message her shortly before she is due. Then send that one reminder with a booking link and two open times, so booking later is easy instead of forgotten." },
+      { q: "Can salon rebooking reminders be automated?", a: "Yes. Your CRM can note each client's last visit and usual gap, then send a reminder when the next visit is due if no appointment is booked. Automation handles the timing, and your team steps in personally when a client replies." },
+    ],
+    sections: [
+      { type: "p", text: "Learning how to get salon clients to rebook is one of the simplest ways to fill your chairs without chasing new clients every week. Most happy clients do not leave because they are unhappy. They leave without a next appointment because nobody asked at the right moment, or because booking later felt easy. Then life gets busy, their hair grows out, and when they finally remember, your Saturday times are gone." },
+      { type: "p", text: "Rebooking fixes that quiet leak. The client gets the time she wants with the stylist she trusts. Your salon gets a fuller diary weeks ahead, instead of hoping the phone rings. It is not pressure. Done well, it is good service, like telling a client how to care for her color at home." },
+      { type: "h2", text: "Ask at the Chair, Not at the Front Desk" },
+      { type: "p", text: "Timing matters more than the exact words. The best moment is while the client is still in the chair, looking at the result and feeling pleased with it. At the front desk she is paying, checking her phone, and thinking about where she needs to be next. A question there feels like an extra sale. The same question at the mirror feels like care." },
+      { type: "p", text: "Spread the idea through the visit so the final question is never a surprise. Mention the return week during the consultation, mention it again while you work, then offer two real times at the end. By then, the client already understands why that week makes sense." },
+      { type: "ul", items: [
+        "At the consultation: name how long the style or color should hold its shape.",
+        "During the service: mention the week the next visit would fall in.",
+        "At the mirror: offer two specific days and times in that week.",
+        "At checkout: confirm the booking and say it is easy to move if plans change.",
+      ] },
+      { type: "h2", text: "Name the Right Week for Each Service" },
+      { type: "p", text: "Vague advice does not book appointments. Saying come back in a month sounds like a sales line. Saying this cut will hold its shape for about six weeks, so the week of the 14th is ideal, sounds like professional advice. The reason matters. Clients rebook when they understand what happens if they wait too long, such as roots showing, ends splitting, or a short shape losing its line." },
+      { type: "p", text: "Agree a normal return gap for each service with your whole team, then adjust it for each client. Short cuts and root color usually need a sooner return. Long layers and balayage can usually wait longer, sometimes with a shorter gloss or tidy visit in between. Write the agreed gap on the client record, so every stylist gives the same advice and your reminder system knows when she is due." },
+      { type: "h2", text: "Offer Two Real Times, Then Stop Talking" },
+      { type: "p", text: "An open question is hard to answer. When would you like to come back asks the client to search her whole calendar in her head. Two real choices are easy. Thursday at 5:30 or Saturday at 10:00 gives her a simple decision, and both answers fill your diary. Offer the two times, then give her a quiet moment to choose. Filling the silence with more talking only makes the question feel bigger." },
+      { type: "callout", title: "Words that work", text: "\"To keep this shape, I would see you again in about six weeks, around the week of the 14th. I have Thursday at 5:30 or Saturday at 10:00 open that week. Which suits you better? You can always move it if your plans change.\"" },
+      { type: "p", text: "That last line matters. Clients commit more easily when moving an appointment is simple. Say plainly that she can reschedule with one message or one tap on the booking link. A booking she can move feels safe. A booking that feels locked in feels risky, so she avoids making it at all." },
+      { type: "h2", text: "Handle 'I Will Book Later' With a Gentle Fallback" },
+      { type: "p", text: "Some clients truly do not know their schedule weeks ahead. Pushing them helps nobody and can make a happy client avoid your salon. Instead, give the later booking a date and a helper. Offer to hold a time for a short period, or agree that you will message her shortly before she is due. Then make sure that message actually gets sent." },
+      { type: "ol", items: [
+        "Thank her and note the week she is due on her record.",
+        "Agree on the reminder: a short message a week or so before that date.",
+        "Send the reminder with her name, the service, two open times, and a booking link.",
+        "If she replies, book her in at once and stop any further reminders.",
+        "If she does not reply, leave it there. One helpful reminder is service; repeated chasing is noise.",
+      ] },
+      { type: "p", text: "This fallback is where many salons leak bookings. The promise to remind lives in a stylist's memory, and memory fails during a busy week. A system that tracks last visit, usual gap, and whether a future appointment exists can send the reminder on time, every time, without anyone keeping a notebook by the till." },
+      { type: "h2", text: "Make Standing Appointments Normal for Regulars" },
+      { type: "p", text: "Your most loyal clients often come on a steady rhythm, the same day and time every few weeks. Offer to hold that standing slot for her next few visits. She never has to remember to book, she keeps her favorite time, and your diary gains appointments you can plan staffing around. Remind her she can move or skip any visit with a quick message, so the standing slot feels like a favor, not a contract." },
+      { type: "h2", text: "Track Your Rebooking Rate Fairly" },
+      { type: "p", text: "You cannot improve what nobody counts. Your rebooking rate is simply the share of completed appointments where the client left with a future appointment booked. Count it the same way every week, look at it by stylist, and talk about it as a team habit rather than a contest. If one stylist rebooks far more than others, ask what she says at the mirror and let the team learn from her." },
+      { type: "p", text: "Also watch the other side of the diary: clients who were due this week, have no booking, and never got a reminder. That list is your fastest source of filled chairs, because those clients already know and like your salon. A weekly check of due-but-not-booked clients takes minutes and often fills gaps that advertising would take weeks to fill." },
+      { type: "h2", text: "Let Automation Carry the Reminder Timing" },
+      { type: "p", text: "Asking at the chair is human work, and your stylists should own it. Remembering every client's due week is timing work, and timing work is what automation does best. With CRM and sales automation, each client's last visit and usual gap trigger one timely reminder only when no appointment is booked, and the reminder stops the moment she books or replies. A Conversation AI Agent can also answer simple booking questions in messages and Instagram DMs while your team is with clients." },
+      { type: "p", text: "That split keeps the personal part personal and removes the forgetting. Stylists give advice and offer two times. The system remembers, reminds, and records. Clients get the appointment they wanted, and your chairs stay fuller with the clients you already earned." },
+      { type: "h2", text: "Start With Your Next Week of Appointments" },
+      { type: "p", text: "You do not need a new program to begin. Agree the return gap for your main services, practice the two-times question at the mirror, and send one reminder to clients who left without a date and are coming due. Count how many leave with a booking this week, then watch that number grow as the habit sticks." },
+      { type: "p", text: "Start with a Free Lead-Leak Audit to see where your salon bookings are leaking, then look at CRM & Sales Automation to run your rebooking reminders without manual chasing." },
+    ],
+  },
+);
+
 export type BlogNicheGuide = {
   niche: string;
   blurb: string;
