@@ -2963,6 +2963,79 @@ BLOG_POSTS.push(
   },
 );
 
+
+BLOG_POSTS.push(
+  {
+    slug: "how-to-get-more-google-reviews-dental-practice",
+    title: "How to Get More Google Reviews for a Dental Practice",
+    keyword: "how to get more Google reviews for a dental practice",
+    description: "Learn how to get more Google reviews for a dental practice: ask every patient the same way, send one direct link the same day, and reply without sharing private health details.",
+    date: "2027-01-02",
+    dateLabel: "January 2, 2027",
+    readTime: "5 min read",
+    tag: "Dental",
+    category: "Reviews",
+    niche: "Dental & Healthcare",
+    summary: "Happy patients rarely leave a review on their own. A fair, steady ask after every visit, with one direct link, turns good care into reviews new patients can trust.",
+    answer: "To get more Google reviews for a dental practice, ask every patient in the same way after the visit, send a short text or email the same day with your direct Google review link, and reply to every review without confirming that anyone is a patient or naming any treatment. Never offer rewards, and never ask only patients you expect to be happy.",
+    ctaPrimary: { label: "Get Your Free Audit", href: "/free-audit" },
+    ctaSecondary: { label: "See CRM & Sales Automation", href: "/solutions/crm-sales-automation" },
+    faqs: [
+      { q: "How do I get more Google reviews for a dental practice?", a: "Ask every patient in the same way, send your direct Google review link by text or email the same day, put a QR code at checkout, and reply to every review. A steady routine works better than one big push." },
+      { q: "Can I ask only happy dental patients for a review?", a: "No. Google requires businesses to ask customers equally. Do not screen patients first and send only happy patients to Google. Use the same fair process for everyone." },
+      { q: "Can I offer a discount for a Google review?", a: "No. Google prohibits incentives in exchange for reviews, including discounts, gifts, or free services. Ask for an honest review and offer nothing in return." },
+      { q: "What should a dental practice avoid in a review reply?", a: "Do not confirm that the reviewer is a patient, name a treatment, mention an appointment date, or discuss care in public. Thank them for the feedback and invite them to contact the practice directly." },
+    ],
+    sections: [
+      { type: "p", text: "A patient leaves your office relieved. The visit was gentle, the team was kind, and the next appointment is booked. Then the day moves on. No review appears, not because the patient was unhappy, but because nobody made the next step easy. Learning how to get more Google reviews for a dental practice starts with that simple gap." },
+      { type: "p", text: "New patients often meet your practice on Google before they ever call. They read what other people say, compare nearby offices, and decide who feels safe to trust. Reviews cannot replace good care, but they can help good care get noticed." },
+      { type: "h2", text: "Why Google Reviews Matter for a Dental Practice" },
+      { type: "p", text: "Dental care is personal. Many patients feel nervous before they book, and they look for signs that your team is patient, clear, and careful. Recent reviews give them those signs in plain words from people in their own area." },
+      { type: "ul", items: [
+        "Reviews help new patients choose between nearby practices.",
+        "A steady flow shows that your practice is active now, not only years ago.",
+        "Patient words can describe comfort, clear costs, kind staff, and easy booking.",
+        "Your replies show how your practice treats people when something goes wrong.",
+      ] },
+      { type: "h2", text: "Ask Every Patient the Same Way" },
+      { type: "p", text: "The fair rule is also the safe rule: ask everyone through the same process. Do not send a private survey first and then send only happy patients to Google. Google calls that kind of screening a banned review practice. It can put reviews and your Business Profile at risk." },
+      { type: "p", text: "A personal ask still matters. At checkout, a team member can thank the patient and say that an honest Google review helps other people find the practice. Keep the words warm and short. Do not pressure the patient, and do not suggest what rating or words to use." },
+      { type: "callout", title: "Words that work", text: "\"Thank you for coming in today. If you have a minute, an honest Google review helps other patients find our practice. We can text you the direct link.\" Then send the same link through your normal same-day process." },
+      { type: "h2", text: "Send One Direct Link the Same Day" },
+      { type: "p", text: "Do not ask patients to search for your practice and find the review button. Use the direct review link from your Google Business Profile. It should open the review form with as few taps as possible. Test it on a phone before your team starts using it, and test it again each month." },
+      { type: "ol", items: [
+        "Get the direct review link for the correct office location.",
+        "Save it in your text and email templates where the whole team can find it.",
+        "Send a short message the same day, while the visit is still fresh.",
+        "Use the patient's first name and your practice name, with no treatment details.",
+        "Send no more than one gentle reminder, then stop.",
+        "Stop all reminders as soon as the patient replies or asks not to be contacted.",
+      ] },
+      { type: "p", text: "Only message patients through channels they have agreed to use for practice messages. Keep the request separate from clinical advice, bills, and appointment details. A review request should never carry private health information." },
+      { type: "h2", text: "Put a QR Code Where Patients Pause" },
+      { type: "p", text: "Some patients would rather scan a code than wait for a text. Put the same direct link behind a QR code at checkout and on appointment cards. Make sure each office uses its own code, so reviews land on the right location. A code at the front desk also helps when a phone number is wrong or a message does not arrive." },
+      { type: "h2", text: "Protect Patient Privacy in Every Reply" },
+      { type: "p", text: "Dental practices have a privacy duty that most local businesses do not. In the United States, health privacy rules can apply to review replies. A public reply must not confirm that the reviewer is your patient. It must not name treatment, appointment dates, diagnoses, or other care details, even when the reviewer mentioned them first." },
+      { type: "p", text: "For a positive review, a short thank-you is enough. For a concern, thank the person for the feedback, say your practice takes concerns seriously, and invite direct contact through a private channel. Do not argue about facts in public. If you are unsure whether a reply is safe, have your privacy lead review it before posting." },
+      { type: "h2", text: "Never Offer Rewards for Reviews" },
+      { type: "p", text: "Do not offer a discount, gift card, prize entry, or free service in exchange for a review. Google prohibits incentives for reviews. Do not ask staff, family, or friends to pose as patients. Honest reviews earned through a fair routine protect your profile and your reputation." },
+      { type: "h2", text: "Build a Weekly Review Routine" },
+      { type: "ul", items: [
+        "Check that every completed visit entered the same review-request process.",
+        "Confirm that reminders stopped after a reply or opt-out.",
+        "Reply to new reviews with privacy-safe words.",
+        "Test the direct link and QR code on a phone.",
+        "Look for repeated themes, such as waiting time or unclear costs, and fix the cause.",
+        "Thank team members who make the ask kindly and consistently.",
+      ] },
+      { type: "p", text: "CRM and sales automation can carry the timing for you: the same-day link, one reminder, and an automatic stop when the patient responds. Your team still owns the welcome, the care, and any sensitive reply. That balance keeps the system fair without adding another manual task to the front desk." },
+      { type: "h2", text: "Start With the Next Patient Who Checks Out" },
+      { type: "p", text: "You do not need a campaign or a reward to get more Google reviews for a dental practice. You need one fair ask, one direct link, and a team routine that happens after every visit. Start with the next checkout, keep patient details private, and let steady honest reviews build trust over time." },
+      { type: "p", text: "Start with a Free Lead-Leak Audit to see where patient follow-up is leaking, then look at CRM & Sales Automation to run review requests and reminders without manual chasing." },
+    ],
+  },
+);
+
 export type BlogNicheGuide = {
   niche: string;
   blurb: string;
